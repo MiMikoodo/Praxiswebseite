@@ -24,7 +24,10 @@ html { scroll-behavior: smooth; }
 body {
   font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto,
                "Helvetica Neue", Arial, sans-serif;
-  background: var(--hintergrund);
+  background:
+    linear-gradient(rgba(245, 243, 239, 0.76), rgba(245, 243, 239, 0.76)),
+    url("../bilder/marmor.jpg") center / cover no-repeat,
+    var(--hintergrund);
   color: var(--text);
   line-height: 1.65;
   font-size: 17px;
@@ -165,7 +168,7 @@ a { color: var(--akzent); }
   margin: 0 auto;
 }
 .bereich-hell {
-  background: var(--hintergrund-hell);
+  background: rgba(235, 232, 225, 0.55);
   max-width: none;
 }
 .bereich-hell > h2,
@@ -409,34 +412,17 @@ a.kontakt-gross:hover { color: var(--akzent); }
   margin-right: auto;
 }
 
-/* ---------- MARMOR-ANMUTUNG (Ihr Praxisschild) ----------
-   Sobald Sie eine Datei "marmor.jpg" in den Ordner "bilder" hochladen,
-   erscheint die Marmorierung dezent in den Kartenflächen. Ohne diese
-   Datei bleibt das Design unverändert. */
-.karte,
-.angebots-block,
-.schritt,
-.kontakt-karte,
-.kontakt-formular,
-#fragen details {
-  background-image:
-    linear-gradient(rgba(253, 252, 250, 0.93), rgba(253, 252, 250, 0.93)),
-    url("../bilder/marmor.jpg");
-  background-size: cover;
-  background-position: center;
-}
-
 /* ---------- TEXTMARKER FÜR NOCH-AUSZUFÜLLEN-STELLEN ----------
    Gelb markierte, rot-fette Stellen sollen Sie vor dem offiziellen Start
    ausfüllen – sie sind bewusst nicht zu übersehen. */
 .platzhalter {
   display: inline-block;
-  background: #fff3bf;
+  background: #fff176;
   color: #8a1515;
   font-weight: 700;
-  padding: 0.15em 0.5em;
+  padding: 0.2em 0.6em;
+  border: 2px dashed #b8860b;
   border-radius: 6px;
-  box-shadow: inset 0 0 0 1px #dfc65c;
 }
 p.platzhalter {
   display: block;
