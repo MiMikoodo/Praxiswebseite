@@ -94,10 +94,10 @@ a:visited { color: var(--akzent); }
   position: relative;
   padding: 6rem 5vw;
   background:
-    linear-gradient(rgba(244, 237, 234, 0.32), rgba(234, 219, 214, 0.45)),
-    url("../bilder/hintergrund-web.jpg") center / cover no-repeat,
-    var(--hintergrund-hell);
-  color: #443a3c;
+    linear-gradient(rgba(38, 44, 41, 0.28), rgba(38, 44, 41, 0.46)),
+    url("../bilder/hero.jpg") center / cover no-repeat,
+    var(--akzent-dunkel);
+  color: #f4f2ec;
 }
 
 .hero-inhalt { max-width: 760px; }
@@ -105,14 +105,14 @@ a:visited { color: var(--akzent); }
 .hero-inhalt h1,
 .hero-inhalt .hero-absatz,
 .hero-inhalt .ueberschrift-klein {
-  text-shadow: 0 1px 12px rgba(255, 252, 250, 0.6);
+  text-shadow: 0 1px 8px rgba(20, 24, 22, 0.45);
 }
 
 .ueberschrift-klein {
   text-transform: uppercase;
   letter-spacing: 0.14em;
   font-size: 0.8rem;
-  color: rgba(68, 58, 60, 0.72);
+  color: rgba(244, 242, 236, 0.75);
   margin-bottom: 1rem;
 }
 
@@ -120,16 +120,16 @@ a:visited { color: var(--akzent); }
 
 .hero-absatz {
   font-size: 1.15rem;
-  color: rgba(68, 58, 60, 0.88);
+  color: rgba(244, 242, 236, 0.88);
   margin: 1.4rem 0 2rem;
   max-width: 34em;
 }
 
 .hero .schaltflaechen .knopf-zweit {
-  color: #443a3c;
-  border-color: rgba(68, 58, 60, 0.55);
+  color: #f4f2ec;
+  border-color: rgba(244, 242, 236, 0.7);
 }
-.hero .schaltflaechen .knopf-zweit:hover { background: rgba(255, 252, 250, 0.4); }
+.hero .schaltflaechen .knopf-zweit:hover { background: rgba(244, 242, 236, 0.12); }
 
 /* ---------- HINWEIS-LEISTE PRIVATPRAXIS ---------- */
 .hinweis-leiste {
@@ -220,6 +220,18 @@ a:visited { color: var(--akzent); }
   text-decoration: none;
   font-size: 0.95rem;
 }
+
+/* ---------- MARMOR-HINTERGRUND (Startseite, Zwei Wege) ---------- */
+.bereich-marmor {
+  max-width: none;
+  background:
+    linear-gradient(rgba(248, 243, 241, 0.72), rgba(248, 243, 241, 0.72)),
+    url("../bilder/hintergrund-web.jpg") center / cover no-repeat,
+    var(--hintergrund-hell);
+  border-top: 1px solid var(--linie);
+  border-bottom: 1px solid var(--linie);
+}
+.bereich-marmor > .wege { max-width: 1000px; margin-left: auto; margin-right: auto; }
 
 /* ---------- ZWEI WEGE (Startseite) ---------- */
 .wege {
