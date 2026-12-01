@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnostik AD(H)S – Privatpraxis Woweruhn, Erlangen</title>
+  <meta name="description" content="Psychotherapeutische Diagnostik bei Verdacht auf AD(H)S: Abklärung über mehrere Sitzungen, auf Wunsch mit Befundbericht. Privatpraxis Woweruhn, Erlangen.">
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+
+  <header class="kopfzeile">
+    <a class="logo" href="index.html">Privatpraxis <strong>Woweruhn</strong></a>
+    <nav class="nav">
+      <a href="therapie.html">Therapie</a>
+      <a href="diagnostik.html" class="nav-aktiv">Diagnostik</a>
+      <a href="supervision.html">Supervision</a>
+      <a href="balintgruppen.html">Balintgruppen</a>
+      <a href="index.html#ueber-mich">Über mich</a>
+      <a href="index.html#kontakt" class="nav-aktion">Kontakt</a>
+    </nav>
+  </header>
+
+  <section class="seiten-kopf">
+    <p class="ueberschrift-klein">Psychotherapeutische Privatpraxis Woweruhn · Erlangen</p>
+    <h1>Diagnostik bei Verdacht auf AD(H)S</h1>
+  </section>
+
+  <section class="bereich">
+    <div class="angebots-block">
+      <h2>Das Angebot</h2>
+      <p class="kurztext">
+        Sollten Sie den Verdacht haben, an einer Aufmerksamkeitsdefizit- oder
+        Hyperaktivitätsstörung (AD(H)S) zu leiden, können Sie dies mittels einer
+        psychotherapeutischen Diagnostik abklären lassen.
+      </p>
+      <p class="kurztext">
+        Die Diagnostik findet in mehreren Sitzungen statt. Sollte sich der Verdacht bestätigen,
+        können Sie bei Bedarf die Erstellung eines Befundberichtes anfordern.
+      </p>
+    </div>
+
+    <div class="angebots-block">
+      <h2>Kosten</h2>
+      <p class="kurztext">
+        Für gesetzlich Versicherte ist die Diagnostik ausschließlich als
+        <strong>Selbstzahlerleistung</strong> möglich.
+      </p>
+    </div>
+
+    <div class="angebots-block">
+      <h2>Wichtig zu wissen</h2>
+      <p class="kurztext">
+        Psychotherapeutinnen und Psychotherapeuten <strong>verordnen keine Medikamente</strong>.
+        Sollten Sie eine medikamentöse Behandlung wünschen, bedarf es einer ärztlichen
+        (Mit-)Behandlung.
+      </p>
+      <p class="kurztext">
+        Die Diagnostik kann auch unterstützend im Rahmen einer laufenden Behandlung der ADHS
+        eingesetzt werden.
+      </p>
+    </div>
+
+    <div class="schaltflaechen cta-block">
+      <a class="knopf knopf-haupt" href="index.html#kontakt">Kontakt aufnehmen</a>
+      <a class="knopf knopf-zweit" href="index.html">Zurück zur Übersicht</a>
+    </div>
+  </section>
+
+  <footer class="fusszeile">
+    <p><strong>Psychotherapeutische Privatpraxis Woweruhn</strong> · Schiffstraße 10 · 91054 Erlangen</p>
+    <p>
+      <a href="impressum.html">Impressum</a> ·
+      <a href="datenschutz.html">Datenschutz</a>
+    </p>
+    <p class="hinweis">Bei akuten Krisen wenden Sie sich bitte an die Telefonseelsorge: <strong>0800 111 0 111</strong> (kostenlos, rund um die Uhr) oder den ärztlichen Bereitschaftsdienst: <strong>116 117</strong>.</p>
+  </footer>
+
+  <div class="cookie-hinweis" id="cookie-hinweis" hidden>
+    <p>
+      <strong>Diese Website ist datenschutzfreundlich:</strong> Es werden keine Cookies gesetzt,
+      kein Tracking eingesetzt und keine Daten zu Werbezwecken gesammelt oder weitergegeben.
+      Details: <a href="datenschutz.html">Datenschutzerklärung</a>.
+    </p>
+    <button type="button" id="cookie-ok" class="knopf knopf-haupt">Verstanden</button>
+  </div>
+
+  <script>
+    (function () {
+      var hinweis = document.getElementById('cookie-hinweis');
+      if (!localStorage.getItem('datenschutzhinweis-gelesen')) {
+        hinweis.hidden = false;
+      }
+      document.getElementById('cookie-ok').addEventListener('click', function () {
+        localStorage.setItem('datenschutzhinweis-gelesen', '1');
+        hinweis.hidden = true;
+      });
+    })();
+  </script>
+
+</body>
+</html>

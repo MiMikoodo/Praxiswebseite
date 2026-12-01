@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supervision, Lehrtherapie &amp; Lehrtätigkeit – Privatpraxis Woweruhn, Erlangen</title>
+  <meta name="description" content="Supervision und Lehrtherapie für Kolleginnen und Kollegen sowie Lehrtätigkeit zu tiefenpsychologischen Themen – Privatpraxis Woweruhn, Erlangen.">
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+
+  <header class="kopfzeile">
+    <a class="logo" href="index.html">Privatpraxis <strong>Woweruhn</strong></a>
+    <nav class="nav">
+      <a href="therapie.html">Therapie</a>
+      <a href="diagnostik.html">Diagnostik</a>
+      <a href="supervision.html" class="nav-aktiv">Supervision</a>
+      <a href="balintgruppen.html">Balintgruppen</a>
+      <a href="index.html#ueber-mich">Über mich</a>
+      <a href="index.html#kontakt" class="nav-aktion">Kontakt</a>
+    </nav>
+  </header>
+
+  <section class="seiten-kopf">
+    <p class="ueberschrift-klein">Psychotherapeutische Privatpraxis Woweruhn · Erlangen</p>
+    <h1>Supervision, Lehrtherapie &amp; Lehrtätigkeit</h1>
+  </section>
+
+  <section class="bereich">
+    <div class="angebots-block">
+      <h2>Für Kolleginnen und Kollegen</h2>
+      <p class="kurztext">
+        Neben der therapeutischen Arbeit bin ich als <strong>Supervisorin</strong> und
+        <strong>Lehrtherapeutin</strong> sowie als <strong>Dozentin</strong> tätig. Ich biete
+        Kolleginnen und Kollegen aus Psychologie, Medizin und angrenzenden Berufen einen
+        geschützten Raum, um die eigene berufliche Praxis zu reflektieren und
+        weiterzuentwickeln.
+      </p>
+    </div>
+
+    <div class="angebots-block">
+      <h2>Supervision</h2>
+      <p class="kurztext">
+        In der Supervision besprechen wir berufliche Fälle und Herausforderungen – etwa aus
+        der psychotherapeutischen, ärztlichen oder pflegerischen Arbeit. Im Zentrum steht die
+        professionelle Beziehungsgestaltung: Wie erleben wir unsere Gegenüber, was löst das
+        in uns aus, und wie können wir damit professionell und gesund umgehen?
+      </p>
+      <p class="kurztext">
+        Supervision ist als Einzelsupervision oder für Teams und Gruppen möglich.
+      </p>
+    </div>
+
+    <div class="angebots-block">
+      <h2>Lehrtherapie</h2>
+      <p class="kurztext">
+        Im Rahmen von Ausbildungen (z. B. zur Psychotherapeutin / zum Psychotherapeuten oder
+        in Gruppenverfahren) biete ich Lehrtherapie an: die eigene therapeutische Erfahrung
+        auf der "Patientinnenseite" als vertiefender Bestandteil der beruflichen
+        Entwicklung.
+      </p>
+    </div>
+
+    <div class="angebots-block">
+      <h2>Dozentin</h2>
+      <p class="kurztext">
+        Als Dozentin unterrichte ich zu tiefenpsychologischen und gruppentherapeutischen
+        Themen – etwa in Ausbildungen, Instituten und Weiterbildungen. Auf Anfrage entwickle
+        ich gern Lehrformate passend zu Ihrem Kontext.
+      </p>
+    </div>
+
+    <div class="angebots-block">
+      <h2>Hintergrund</h2>
+      <p class="kurztext">
+        Meine Qualifikationen hierfür: Fachkunde in tiefenpsychologisch fundierter
+        Psychotherapie, Gruppenzusatzqualifikation sowie langjährige Tätigkeit in
+        Ausbildungskontexten. Ich bin Mitglied im Berufsverband der Approbierten
+        Gruppenpsychotherapeuten e. V. (BAG), in der Deutschen Balintgesellschaft (DBG) und
+        im Psychodynamischen Institut Nürnberg.
+      </p>
+    </div>
+
+    <div class="schaltflaechen cta-block">
+      <a class="knopf knopf-haupt" href="index.html#kontakt">Anfragen</a>
+      <a class="knopf knopf-zweit" href="index.html">Zurück zur Übersicht</a>
+    </div>
+  </section>
+
+  <footer class="fusszeile">
+    <p><strong>Psychotherapeutische Privatpraxis Woweruhn</strong> · Schiffstraße 10 · 91054 Erlangen</p>
+    <p>
+      <a href="impressum.html">Impressum</a> ·
+      <a href="datenschutz.html">Datenschutz</a>
+    </p>
+    <p class="hinweis">Bei akuten Krisen wenden Sie sich bitte an die Telefonseelsorge: <strong>0800 111 0 111</strong> (kostenlos, rund um die Uhr) oder den ärztlichen Bereitschaftsdienst: <strong>116 117</strong>.</p>
+  </footer>
+
+  <div class="cookie-hinweis" id="cookie-hinweis" hidden>
+    <p>
+      <strong>Diese Website ist datenschutzfreundlich:</strong> Es werden keine Cookies gesetzt,
+      kein Tracking eingesetzt und keine Daten zu Werbezwecken gesammelt oder weitergegeben.
+      Details: <a href="datenschutz.html">Datenschutzerklärung</a>.
+    </p>
+    <button type="button" id="cookie-ok" class="knopf knopf-haupt">Verstanden</button>
+  </div>
+
+  <script>
+    (function () {
+      var hinweis = document.getElementById('cookie-hinweis');
+      if (!localStorage.getItem('datenschutzhinweis-gelesen')) {
+        hinweis.hidden = false;
+      }
+      document.getElementById('cookie-ok').addEventListener('click', function () {
+        localStorage.setItem('datenschutzhinweis-gelesen', '1');
+        hinweis.hidden = true;
+      });
+    })();
+  </script>
+
+</body>
+</html>

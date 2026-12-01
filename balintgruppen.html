@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balintgruppen – Privatpraxis Woweruhn, Erlangen</title>
+  <meta name="description" content="Balintgruppen für Berufe im medizinischen und psychosozialen Feld – geplant ab Herbst/Winter 2027, Anmeldungen werden entgegengenommen. Privatpraxis Woweruhn, Erlangen.">
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+
+  <header class="kopfzeile">
+    <a class="logo" href="index.html">Privatpraxis <strong>Woweruhn</strong></a>
+    <nav class="nav">
+      <a href="therapie.html">Therapie</a>
+      <a href="diagnostik.html">Diagnostik</a>
+      <a href="supervision.html">Supervision</a>
+      <a href="balintgruppen.html" class="nav-aktiv">Balintgruppen</a>
+      <a href="index.html#ueber-mich">Über mich</a>
+      <a href="index.html#kontakt" class="nav-aktion">Kontakt</a>
+    </nav>
+  </header>
+
+  <section class="seiten-kopf">
+    <p class="ueberschrift-klein">Psychotherapeutische Privatpraxis Woweruhn · Erlangen</p>
+    <h1>Balintgruppen</h1>
+  </section>
+
+  <section class="bereich">
+    <div class="angebots-block">
+      <h2>Geplant ab Herbst/Winter 2027 <span class="markierung">Anmeldungen offen</span></h2>
+      <p class="kurztext">
+        Ich plane die Gründung von Balintgruppen mit Start <strong>voraussichtlich ab
+        Herbst/Winter 2027</strong>. <strong>Anmeldungen werden bereits jetzt
+        entgegengenommen</strong> – so können wir Zusammensetzung und Termine frühzeitig
+        aufeinander abstimmen. Melden Sie sich einfach über die
+        <a href="index.html#kontakt">Kontaktmöglichkeiten</a>.
+      </p>
+    </div>
+
+    <div class="angebots-block">
+      <h2>Was ist eine Balint-Gruppe?</h2>
+      <p class="kurztext">
+        Balintgruppen sind fallzentrierte Gruppen für Berufstätige im medizinischen und
+        psychosozialen Feld – Ärztinnen und Ärzte, Psychotherapeutinnen und Psychotherapeuten
+        sowie weitere Gesundheitsberufe. Benannt sind sie nach dem Psychoanalytiker
+        Michael Balint.
+      </p>
+      <p class="kurztext">
+        Im Mittelpunkt steht die <strong>Beziehung zwischen Behandelnden und Behandelten</strong>:
+        Eine Teilnehmerin oder ein Teilnehmer stellt einen Fall aus der eigenen Praxis vor –
+        und die Gruppe spürt nach, wie dieser Fall auf die Behandelnden wirkt. Welche Gefühle,
+        Bilder und Reaktionen sind geweckt worden? Diese Reflexion eröffnet neue Perspektiven
+        auf schwierige Situationen, entlastet und schützt vor beruflicher Erschöpfung.
+      </p>
+    </div>
+
+    <div class="angebots-block">
+      <h2>Für wen lohnt sich eine Balint-Gruppe?</h2>
+      <ul class="liste">
+        <li>Für alle, die in helfenden Berufen regelmäßig in intensiven Beziehungen arbeiten</li>
+        <li>Für Berufseinsteigende, die Sicherheit im Umgang mit übertragungs- und gegenübertragungsdynamiken gewinnen möchten</li>
+        <li>Für Erfahrene, die ihre Wahrnehmung schärfen und sich regelmäßig austauschen wollen</li>
+        <li>Für Teams und Institutionen, die eine feste Reflexionsstruktur suchen</li>
+      </ul>
+    </div>
+
+    <div class="angebots-block">
+      <h2>Leitung</h2>
+      <p class="kurztext">
+        Die Gruppen werden von mir geleitet. Als Gruppenpsychotherapeutin mit
+        Gruppenzusatzqualifikation und Mitglied der Deutschen Balintgesellschaft (DBG) bringe
+        ich langjährige Erfahrung in der Leitung von Gruppen und in der Arbeit mit
+        Beziehungsdynamiken mit.
+      </p>
+    </div>
+
+    <div class="schaltflaechen cta-block">
+      <a class="knopf knopf-haupt" href="index.html#kontakt">Anmeldung / Interesse bekunden</a>
+      <a class="knopf knopf-zweit" href="index.html">Zurück zur Übersicht</a>
+    </div>
+  </section>
+
+  <footer class="fusszeile">
+    <p><strong>Psychotherapeutische Privatpraxis Woweruhn</strong> · Schiffstraße 10 · 91054 Erlangen</p>
+    <p>
+      <a href="impressum.html">Impressum</a> ·
+      <a href="datenschutz.html">Datenschutz</a>
+    </p>
+    <p class="hinweis">Bei akuten Krisen wenden Sie sich bitte an die Telefonseelsorge: <strong>0800 111 0 111</strong> (kostenlos, rund um die Uhr) oder den ärztlichen Bereitschaftsdienst: <strong>116 117</strong>.</p>
+  </footer>
+
+  <div class="cookie-hinweis" id="cookie-hinweis" hidden>
+    <p>
+      <strong>Diese Website ist datenschutzfreundlich:</strong> Es werden keine Cookies gesetzt,
+      kein Tracking eingesetzt und keine Daten zu Werbezwecken gesammelt oder weitergegeben.
+      Details: <a href="datenschutz.html">Datenschutzerklärung</a>.
+    </p>
+    <button type="button" id="cookie-ok" class="knopf knopf-haupt">Verstanden</button>
+  </div>
+
+  <script>
+    (function () {
+      var hinweis = document.getElementById('cookie-hinweis');
+      if (!localStorage.getItem('datenschutzhinweis-gelesen')) {
+        hinweis.hidden = false;
+      }
+      document.getElementById('cookie-ok').addEventListener('click', function () {
+        localStorage.setItem('datenschutzhinweis-gelesen', '1');
+        hinweis.hidden = true;
+      });
+    })();
+  </script>
+
+</body>
+</html>

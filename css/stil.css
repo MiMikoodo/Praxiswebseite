@@ -24,10 +24,7 @@ html { scroll-behavior: smooth; }
 body {
   font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto,
                "Helvetica Neue", Arial, sans-serif;
-  background:
-    linear-gradient(rgba(245, 243, 239, 0.76), rgba(245, 243, 239, 0.76)),
-    url("../bilder/marmor.jpg") center / cover no-repeat,
-    var(--hintergrund);
+  background: var(--hintergrund);
   color: var(--text);
   line-height: 1.65;
   font-size: 17px;
@@ -168,7 +165,7 @@ a { color: var(--akzent); }
   margin: 0 auto;
 }
 .bereich-hell {
-  background: rgba(235, 232, 225, 0.55);
+  background: var(--hintergrund-hell);
   max-width: none;
 }
 .bereich-hell > h2,
@@ -453,6 +450,29 @@ p.platzhalter {
 .cookie-hinweis p { flex: 1 1 320px; font-size: 0.95rem; margin: 0; }
 .cookie-hinweis a { color: #ccd6ce; }
 .cookie-hinweis .knopf { flex: 0 0 auto; padding: 0.55rem 1.2rem; }
+
+/* ---------- UNTERSEITEN ---------- */
+.seiten-kopf {
+  background: var(--akzent-dunkel);
+  color: #f4f2ec;
+  padding: 3.5rem 5vw;
+}
+.seiten-kopf h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
+.seiten-kopf .ueberschrift-klein { color: rgba(244, 242, 236, 0.72); }
+
+.nav-aktiv {
+  color: var(--akzent) !important;
+  font-weight: 700;
+  border-bottom: 2px solid var(--akzent);
+}
+
+.liste { padding-left: 1.4rem; margin: 0.6rem 0 1rem; }
+.liste li { margin-bottom: 0.4rem; }
+
+.cta-block { margin-top: 2.5rem; }
+
+.ke-schritte { padding-left: 1.5rem; margin: 1rem 0 1.5rem; }
+.ke-schritte li { margin-bottom: 0.9rem; }
 
 /* ---------- KLEINE BILDSCHIRME ---------- */
 @media (max-width: 820px) {
