@@ -435,7 +435,7 @@ p.platzhalter {
 .cookie-hinweis {
   position: fixed;
   left: 50%;
-  bottom: 1.2rem;
+  top: 4.6rem;
   transform: translateX(-50%);
   z-index: 100;
   width: min(680px, 92vw);
