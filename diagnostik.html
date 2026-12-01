@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Diagnostik AD(H)S – Privatpraxis Woweruhn, Erlangen</title>
   <meta name="description" content="Psychotherapeutische Diagnostik bei Verdacht auf AD(H)S: Abklärung über mehrere Sitzungen, auf Wunsch mit Befundbericht. Privatpraxis Woweruhn, Erlangen.">
-  <link rel="stylesheet" href="css/stil.css?v=4">
+  <link rel="stylesheet" href="css/stil.css?v=5">
 </head>
 <body>
 
@@ -81,7 +81,7 @@
     <p>
       <strong>Diese Website ist datenschutzfreundlich:</strong> Es werden keine Cookies gesetzt,
       kein Tracking eingesetzt und keine Daten zu Werbezwecken gesammelt oder weitergegeben.
-      Details: <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>.
+      Details: <a href="datenschutz.html" data-ds-modal>Datenschutzerklärung</a>.
     </p>
     <button type="button" id="cookie-ok" class="knopf knopf-haupt">Verstanden</button>
   </div>
@@ -96,6 +96,54 @@
         localStorage.setItem('datenschutzhinweis-gelesen', '1');
         hinweis.hidden = true;
       });
+    })();
+  </script>
+
+
+  <div class="modal" id="ds-modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Datenschutzerklaerung">
+      <div class="modal-kopf">
+        <button type="button" class="knopf knopf-zweit modal-zu">× Fenster schließen</button>
+      </div>
+      <div class="modal-body">Wird geladen …</div>
+      <p class="modal-fuss"><a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung als eigene Seite öffnen →</a></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var modal = document.getElementById('ds-modal');
+      var inhalt = modal.querySelector('.modal-body');
+      var geladen = false;
+      function oeffnen(e) {
+        e.preventDefault();
+        if (!geladen) {
+          fetch('datenschutz.html')
+            .then(function (r) { return r.text(); })
+            .then(function (t) {
+              var doc = new DOMParser().parseFromString(t, 'text/html');
+              var haupt = doc.querySelector('main.inhalt-seite');
+              if (haupt) {
+                var zurueck = haupt.querySelector('.zurueck');
+                if (zurueck) { zurueck.remove(); }
+                inhalt.innerHTML = haupt.innerHTML;
+              } else {
+                inhalt.innerHTML = '<p>Bitte \u00f6ffnen Sie die <a href="datenschutz.html" target="_blank">Datenschutzerkl\u00e4rung</a>.</p>';
+              }
+              geladen = true;
+              modal.hidden = false;
+            });
+        } else {
+          modal.hidden = false;
+        }
+      }
+      function schliessen() { modal.hidden = true; }
+      Array.prototype.forEach.call(document.querySelectorAll('[data-ds-modal]'), function (l) {
+        l.addEventListener('click', oeffnen);
+      });
+      modal.querySelector('.modal-zu').addEventListener('click', schliessen);
+      modal.addEventListener('click', function (e) { if (e.target === modal) { schliessen(); } });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { schliessen(); } });
     })();
   </script>
 
