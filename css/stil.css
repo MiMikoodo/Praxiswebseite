@@ -333,6 +333,18 @@ details[open] summary::before { content: "– "; }
 a.kontakt-gross:hover { color: var(--akzent); }
 .kontakt-zusatz { color: var(--text-zart); font-size: 0.9rem; }
 
+.datenschutz-hinweis {
+  background: var(--hintergrund-hell);
+  border: 1px solid var(--linie);
+  border-radius: 12px;
+  padding: 1rem 1.3rem;
+  font-size: 0.92rem;
+  color: var(--text-zart);
+  max-width: 620px;
+  margin-bottom: 1.5rem;
+}
+.datenschutz-hinweis strong { color: var(--text); }
+
 .kontakt-formular {
   background: var(--hintergrund-karte);
   border: 1px solid var(--linie);
