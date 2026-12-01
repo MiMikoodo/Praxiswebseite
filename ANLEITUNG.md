@@ -13,9 +13,14 @@ Dateien:
 
 | Datei | Was es ist |
 |---|---|
-| `index.html` | Die **Hauptseite** (Startseite, Angebot, Über mich, Kontakt) |
+| `index.html` | Die **Startseite** (Übersicht mit zwei Wegen, Über mich, Kontakt) |
+| `therapie.html` | Unterseite: Psychotherapie + häufige Fragen |
+| `diagnostik.html` | Unterseite: AD(H)S-Diagnostik |
+| `supervision.html` | Unterseite: Supervision, Lehrtherapie, Dozentin |
+| `balintgruppen.html` | Unterseite: Balintgruppen (geplant ab Herbst/Winter 2027) |
+| `kostenerstattung.html` | Unterseite: Kostenerstattungsverfahren |
 | `impressum.html` | Impressum (in Deutschland gesetzlich Pflicht) |
-| `datenschutz.html` | Datenschutzerklärung (Grundgerüst – bitte anpassen lassen!) |
+| `datenschutz.html` | Datenschutzerklärung |
 | `css/stil.css` | Das **Design** (Farben, Schriften, Layout) |
 | `bilder/` | Hier kommen **Ihre Bilder** hinein (siehe README.txt im Ordner) |
 | `ANLEITUNG.md` | Diese Anleitung |
@@ -175,6 +180,16 @@ Farbcodes zum Ausprobieren: https://www.color-hex.com
 
 ---
 
+## Während der Bauphase: Website bleibt unsichtbar für Google
+
+Solange die Website „under construction" ist, enthält **jede Seite** die Zeile
+`<meta name="robots" content="noindex, nofollow">`. Das bedeutet: Google nimmt die
+Seiten nicht in die Suche auf, auch wenn es sie findet. Sie selbst und Leute, denen
+Sie den Link schicken, können alles normal ansehen.
+
+**Beim offiziellen Start:** Sagen Sie mir Bescheid – ich entferne diese Zeile auf
+allen Seiten, und danach kann die Website bei Google gefunden werden.
+
 ## Checkliste vor dem Online-Gang
 
 - [ ] Alle `[eckigen Klammern]` in `index.html` ersetzt
@@ -185,5 +200,6 @@ Farbcodes zum Ausprobieren: https://www.color-hex.com
 - [ ] Impressum ausgefüllt
 - [ ] Datenschutzerklärung fachlich prüfen lassen
 - [ ] Website einmal am Handy angesehen (sieht automatisch gut aus)
+- [ ] Mir Bescheid geben: `noindex`-Zeile entfernen, damit Google die Seite findet
 
 Viel Erfolg mit Ihrer Praxis-Website!
