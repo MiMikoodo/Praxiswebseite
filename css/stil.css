@@ -1,19 +1,19 @@
 /* ============================================================
    Praxis-Website – Gestaltung (Farben, Abstände, Layout)
-   Farben können Sie unten bei "FARBEN" in einer Stelle ändern.
+   Farben können Sie unten bei "FARBEN" an einer Stelle ändern.
    ============================================================ */
 
 /* ---------- FARBEN ---------- */
 :root {
-  --hintergrund:        #faf7f1;   /* warmes, helles Beige */
-  --hintergrund-hell:   #eef3ee;   /* zartes Salbeigrün    */
-  --hintergrund-karte:  #ffffff;
-  --text:               #2f3a34;   /* dunkles Grün-Grau    */
-  --text-zart:          #5c6b62;
-  --akzent:             #4a6b5d;   /* beruhigendes Grün    */
-  --akzent-dunkel:      #375247;
-  --akzent-hell:        #dce8e0;
-  --linie:              #e2ddd2;
+  --hintergrund:        #f5f3ef;   /* warmes, gedämpftes Hell   */
+  --hintergrund-hell:   #ebe8e1;   /* gedecktes Sand-Grau       */
+  --hintergrund-karte:  #fdfcfa;
+  --text:               #33383b;   /* ruhiges Anthrazit         */
+  --text-zart:          #5f6669;
+  --akzent:             #5c6b62;   /* gedecktes Grau-Grün       */
+  --akzent-dunkel:      #46534c;
+  --akzent-hell:        #dfe3de;
+  --linie:              #ddd8cf;
 }
 
 /* ---------- GRUNDLAGEN ---------- */
@@ -30,13 +30,13 @@ body {
   font-size: 17px;
 }
 
-img { max-width: 100%; display: block; border-radius: 14px; }
+img { max-width: 100%; display: block; border-radius: 12px; }
 
-h1, h2, h3 { line-height: 1.25; font-weight: 700; }
+h1, h2, h3 { line-height: 1.25; font-weight: 600; }
 
-h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
-h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin-bottom: 1rem; }
-h3 { font-size: 1.2rem; }
+h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); letter-spacing: 0.01em; }
+h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); margin-bottom: 1rem; }
+h3 { font-size: 1.15rem; }
 
 a { color: var(--akzent); }
 
@@ -50,18 +50,18 @@ a { color: var(--akzent); }
   justify-content: space-between;
   gap: 1rem;
   padding: 0.9rem 5vw;
-  background: rgba(250, 247, 241, 0.95);
+  background: rgba(245, 243, 239, 0.94);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--linie);
   flex-wrap: wrap;
 }
 
 .logo {
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   color: var(--text);
   text-decoration: none;
 }
-.logo strong { color: var(--akzent); }
+.logo strong { color: var(--akzent); font-weight: 600; }
 
 .nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
 .nav a {
@@ -79,38 +79,51 @@ a { color: var(--akzent); }
 }
 .nav-aktion:hover { background: var(--akzent-dunkel); }
 
-/* ---------- HERO (Startbereich) ---------- */
+/* ---------- HERO (Startbereich mit Hintergrundbild) ---------- */
 .hero {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 3rem;
+  min-height: 72vh;
+  display: flex;
   align-items: center;
-  padding: 4.5rem 5vw 4rem;
-  max-width: 1200px;
-  margin: 0 auto;
+  position: relative;
+  padding: 6rem 5vw;
+  background:
+    linear-gradient(rgba(38, 44, 41, 0.58), rgba(38, 44, 41, 0.72)),
+    url("../bilder/hero.jpg") center / cover no-repeat,
+    var(--akzent-dunkel);
+  color: #f4f2ec;
 }
+
+.hero-inhalt { max-width: 760px; }
 
 .ueberschrift-klein {
   text-transform: uppercase;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   font-size: 0.8rem;
-  color: var(--text-zart);
-  margin-bottom: 0.8rem;
+  color: rgba(244, 242, 236, 0.75);
+  margin-bottom: 1rem;
 }
 
 .hero-absatz {
   font-size: 1.15rem;
-  color: var(--text-zart);
-  margin: 1.2rem 0 1.8rem;
+  color: rgba(244, 242, 236, 0.88);
+  margin: 1.4rem 0 2rem;
   max-width: 34em;
 }
 
-.hero-bild img {
-  width: 100%;
-  height: 100%;
-  min-height: 320px;
-  object-fit: cover;
-  box-shadow: 0 18px 40px rgba(47, 58, 52, 0.15);
+.hero .schaltflaechen .knopf-zweit {
+  color: #f4f2ec;
+  border-color: rgba(244, 242, 236, 0.7);
+}
+.hero .schaltflaechen .knopf-zweit:hover { background: rgba(244, 242, 236, 0.12); }
+
+/* ---------- HINWEIS-LEISTE PRIVATPRAXIS ---------- */
+.hinweis-leiste {
+  background: var(--akzent-hell);
+  border-bottom: 1px solid var(--linie);
+  padding: 0.9rem 5vw;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--text);
 }
 
 /* ---------- KNÖPFE ---------- */
@@ -118,11 +131,11 @@ a { color: var(--akzent); }
 
 .knopf {
   display: inline-block;
-  padding: 0.85rem 1.6rem;
+  padding: 0.8rem 1.6rem;
   border-radius: 999px;
   text-decoration: none;
-  font-weight: 600;
-  border: none;
+  font-weight: 500;
+  border: 1px solid transparent;
   cursor: pointer;
   font-size: 1rem;
   transition: background 0.2s ease, transform 0.1s ease;
@@ -135,24 +148,14 @@ a { color: var(--akzent); }
 .knopf-zweit {
   background: transparent;
   color: var(--akzent);
-  border: 2px solid var(--akzent);
+  border: 1px solid var(--akzent);
 }
 .knopf-zweit:hover { background: var(--akzent-hell); }
-
-.blickpunkte {
-  display: flex;
-  gap: 1.5rem;
-  flex-wrap: wrap;
-  list-style: none;
-  margin-top: 1.8rem;
-  color: var(--text-zart);
-  font-size: 0.95rem;
-}
 
 /* ---------- BEREICHE ---------- */
 .bereich {
   padding: 4rem 5vw;
-  max-width: 1100px;
+  max-width: 1080px;
   margin: 0 auto;
 }
 .bereich-hell {
@@ -184,23 +187,29 @@ a { color: var(--akzent); }
 .karte {
   background: var(--hintergrund-karte);
   border: 1px solid var(--linie);
-  border-radius: 16px;
+  border-radius: 14px;
   padding: 1.6rem 1.4rem;
 }
-.karte-ikone { font-size: 1.8rem; display: block; margin-bottom: 0.6rem; }
-.karte p { color: var(--text-zart); font-size: 0.97rem; margin-top: 0.4rem; }
+.karte-ikone {
+  font-size: 1.4rem;
+  display: block;
+  margin-bottom: 0.6rem;
+  color: var(--akzent);
+}
+.karte p { color: var(--text-zart); font-size: 0.95rem; margin-top: 0.4rem; }
 .karte-link {
   display: inline-block;
   margin-top: 0.8rem;
   font-weight: 600;
   text-decoration: none;
+  font-size: 0.95rem;
 }
 
 /* ---------- ANGEBOT / AUFKLAPPBAR ---------- */
 .angebots-block {
   background: var(--hintergrund-karte);
   border: 1px solid var(--linie);
-  border-radius: 18px;
+  border-radius: 16px;
   padding: 1.8rem 2rem;
   margin-bottom: 1.4rem;
 }
@@ -209,7 +218,7 @@ a { color: var(--akzent); }
   display: inline-block;
   background: var(--akzent-hell);
   color: var(--akzent-dunkel);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 600;
   padding: 0.2rem 0.7rem;
   border-radius: 999px;
@@ -251,7 +260,7 @@ details[open] summary::before { content: "– "; }
 
 .schritt {
   background: var(--hintergrund-karte);
-  border-radius: 16px;
+  border-radius: 14px;
   padding: 1.6rem;
   border: 1px solid var(--linie);
 }
@@ -260,20 +269,20 @@ details[open] summary::before { content: "– "; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 2.4rem;
-  height: 2.4rem;
+  width: 2.3rem;
+  height: 2.3rem;
   border-radius: 50%;
   background: var(--akzent);
   color: #fff;
-  font-weight: 700;
+  font-weight: 600;
   margin-bottom: 0.8rem;
 }
-.schritt p { color: var(--text-zart); font-size: 0.97rem; margin-top: 0.4rem; }
+.schritt p { color: var(--text-zart); font-size: 0.95rem; margin-top: 0.4rem; }
 
 /* ---------- ÜBER MICH ---------- */
 .bereich-ueber-mich {
   display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
+  grid-template-columns: 0.75fr 1.25fr;
   gap: 3rem;
   align-items: center;
 }
@@ -281,17 +290,18 @@ details[open] summary::before { content: "– "; }
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  box-shadow: 0 18px 40px rgba(47, 58, 52, 0.15);
+  filter: saturate(0.85);
+  background: var(--hintergrund-hell);
+  min-height: 300px;
 }
 
 /* ---------- FAQ ---------- */
 #fragen details {
   background: var(--hintergrund-karte);
   border: 1px solid var(--linie);
-  border-radius: 14px;
+  border-radius: 12px;
   padding: 1.1rem 1.4rem;
   margin-bottom: 0.8rem;
-  border-top: 1px solid var(--linie);
 }
 
 /* ---------- KONTAKT ---------- */
@@ -307,15 +317,15 @@ details[open] summary::before { content: "– "; }
 .kontakt-karte {
   background: var(--hintergrund-karte);
   border: 1px solid var(--linie);
-  border-radius: 16px;
+  border-radius: 14px;
   padding: 1.5rem;
   text-align: center;
 }
 
 .kontakt-gross {
   display: inline-block;
-  font-size: 1.15rem;
-  font-weight: 700;
+  font-size: 1.12rem;
+  font-weight: 600;
   color: var(--text);
   text-decoration: none;
   margin: 0.4rem 0;
@@ -326,7 +336,7 @@ a.kontakt-gross:hover { color: var(--akzent); }
 .kontakt-formular {
   background: var(--hintergrund-karte);
   border: 1px solid var(--linie);
-  border-radius: 18px;
+  border-radius: 16px;
   padding: 2rem;
   max-width: 620px;
   display: flex;
@@ -366,16 +376,16 @@ a.kontakt-gross:hover { color: var(--akzent); }
 /* ---------- FUSSZEILE ---------- */
 .fusszeile {
   background: var(--akzent-dunkel);
-  color: #e8efe9;
+  color: #e6e9e4;
   text-align: center;
   padding: 2.5rem 5vw;
   font-size: 0.95rem;
 }
-.fusszeile a { color: #cfe0d5; }
+.fusszeile a { color: #ccd6ce; }
 .fusszeile .hinweis {
   margin-top: 1.2rem;
   font-size: 0.85rem;
-  color: #b9cec1;
+  color: #b7c2ba;
   max-width: 46em;
   margin-left: auto;
   margin-right: auto;
@@ -383,9 +393,7 @@ a.kontakt-gross:hover { color: var(--akzent); }
 
 /* ---------- KLEINE BILDSCHIRME ---------- */
 @media (max-width: 820px) {
-  .hero { grid-template-columns: 1fr; padding-top: 2.5rem; }
-  .hero-bild { order: -1; }
-  .hero-bild img { min-height: 220px; }
+  .hero { min-height: 56vh; padding: 4rem 5vw; }
   .bereich-ueber-mich { grid-template-columns: 1fr; }
   .ueber-mich-bild { max-width: 380px; }
   .kopfzeile { justify-content: center; }
