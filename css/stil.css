@@ -10,11 +10,11 @@
   --hintergrund-karte:  #faf6f4;   /* Kacheln: leicht altrosa-getönt */
   --text:               #3a3436;   /* ruhiges Anthrazit-Braun      */
   --text-zart:          #6b6264;
-  --titel:              #56454a;   /* Überschriften: warmes Mauve  */
-  --akzent:             #8d6f70;   /* gedecktes Mauve              */
-  --akzent-dunkel:      #6e5456;
-  --akzent-hell:        #ecdfdc;
-  --linie:              #ddd0cd;
+  --titel:              #4e3f4d;   /* Überschriften: warmes Mauve  */
+  --akzent:             #71566e;   /* gedecktes Mauve              */
+  --akzent-dunkel:      #59465a;
+  --akzent-hell:        #eadfe9;
+  --linie:              #d8cdd3;
 }
 
 /* ---------- GRUNDLAGEN ---------- */
@@ -471,16 +471,16 @@ a.kontakt-gross:hover { color: var(--akzent); }
 /* ---------- FUSSZEILE ---------- */
 .fusszeile {
   background: var(--akzent-dunkel);
-  color: #e6e9e4;
+  color: #ece6eb;
   text-align: center;
   padding: 2.5rem 5vw;
   font-size: 0.95rem;
 }
-.fusszeile a { color: #ccd6ce; }
+.fusszeile a { color: #d3c8d2; }
 .fusszeile .hinweis {
   margin-top: 1.2rem;
   font-size: 0.85rem;
-  color: #b7c2ba;
+  color: #b5a9b5;
   max-width: 46em;
   margin-left: auto;
   margin-right: auto;
@@ -514,7 +514,7 @@ p.platzhalter {
   z-index: 100;
   width: min(680px, 92vw);
   background: var(--akzent-dunkel);
-  color: #eef1ec;
+  color: #f0ebef;
   border-radius: 14px;
   padding: 1.2rem 1.5rem;
   box-shadow: 0 14px 40px rgba(20, 24, 22, 0.35);
@@ -525,7 +525,7 @@ p.platzhalter {
 }
 .cookie-hinweis[hidden] { display: none; }
 .cookie-hinweis p { flex: 1 1 320px; font-size: 0.95rem; margin: 0; }
-.cookie-hinweis a { color: #ccd6ce; }
+.cookie-hinweis a { color: #d3c8d2; }
 .cookie-hinweis .knopf { flex: 0 0 auto; padding: 0.55rem 1.2rem; }
 
 /* ---------- UNTERSEITEN ---------- */
@@ -549,6 +549,26 @@ p.platzhalter {
 
 .ke-schritte { padding-left: 1.5rem; margin: 1rem 0 1.5rem; }
 .ke-schritte li { margin-bottom: 0.9rem; }
+
+/* ---------- GRAU-ALTROSA-SEKTION (Über mich) ---------- */
+.bereich-graurosa {
+  background: #ece3e0;
+  border-top: 1px solid var(--linie);
+  border-bottom: 1px solid var(--linie);
+}
+
+/* ---------- BILDER AUF UNTERSEITEN ---------- */
+.bild-bereich {
+  padding: 2.5rem 5vw 0;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.seiten-bild {
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  border-radius: 16px;
+}
 
 /* ---------- KLEINE BILDSCHIRME ---------- */
 @media (max-width: 820px) {
