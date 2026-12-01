@@ -1,0 +1,393 @@
+/* ============================================================
+   Praxis-Website – Gestaltung (Farben, Abstände, Layout)
+   Farben können Sie unten bei "FARBEN" in einer Stelle ändern.
+   ============================================================ */
+
+/* ---------- FARBEN ---------- */
+:root {
+  --hintergrund:        #faf7f1;   /* warmes, helles Beige */
+  --hintergrund-hell:   #eef3ee;   /* zartes Salbeigrün    */
+  --hintergrund-karte:  #ffffff;
+  --text:               #2f3a34;   /* dunkles Grün-Grau    */
+  --text-zart:          #5c6b62;
+  --akzent:             #4a6b5d;   /* beruhigendes Grün    */
+  --akzent-dunkel:      #375247;
+  --akzent-hell:        #dce8e0;
+  --linie:              #e2ddd2;
+}
+
+/* ---------- GRUNDLAGEN ---------- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto,
+               "Helvetica Neue", Arial, sans-serif;
+  background: var(--hintergrund);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 17px;
+}
+
+img { max-width: 100%; display: block; border-radius: 14px; }
+
+h1, h2, h3 { line-height: 1.25; font-weight: 700; }
+
+h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin-bottom: 1rem; }
+h3 { font-size: 1.2rem; }
+
+a { color: var(--akzent); }
+
+/* ---------- NAVIGATION ---------- */
+.kopfzeile {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 5vw;
+  background: rgba(250, 247, 241, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--linie);
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.1rem;
+  color: var(--text);
+  text-decoration: none;
+}
+.logo strong { color: var(--akzent); }
+
+.nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
+.nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+}
+.nav a:hover { color: var(--akzent); }
+
+.nav-aktion {
+  background: var(--akzent);
+  color: #fff !important;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+}
+.nav-aktion:hover { background: var(--akzent-dunkel); }
+
+/* ---------- HERO (Startbereich) ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 4.5rem 5vw 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ueberschrift-klein {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  color: var(--text-zart);
+  margin-bottom: 0.8rem;
+}
+
+.hero-absatz {
+  font-size: 1.15rem;
+  color: var(--text-zart);
+  margin: 1.2rem 0 1.8rem;
+  max-width: 34em;
+}
+
+.hero-bild img {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+  box-shadow: 0 18px 40px rgba(47, 58, 52, 0.15);
+}
+
+/* ---------- KNÖPFE ---------- */
+.schaltflaechen { display: flex; gap: 0.9rem; flex-wrap: wrap; }
+
+.knopf {
+  display: inline-block;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+.knopf:active { transform: scale(0.98); }
+
+.knopf-haupt { background: var(--akzent); color: #fff; }
+.knopf-haupt:hover { background: var(--akzent-dunkel); }
+
+.knopf-zweit {
+  background: transparent;
+  color: var(--akzent);
+  border: 2px solid var(--akzent);
+}
+.knopf-zweit:hover { background: var(--akzent-hell); }
+
+.blickpunkte {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  list-style: none;
+  margin-top: 1.8rem;
+  color: var(--text-zart);
+  font-size: 0.95rem;
+}
+
+/* ---------- BEREICHE ---------- */
+.bereich {
+  padding: 4rem 5vw;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.bereich-hell {
+  background: var(--hintergrund-hell);
+  max-width: none;
+}
+.bereich-hell > h2,
+.bereich-hell > .bereich-einleitung,
+.bereich-hell > .karten,
+.bereich-hell > .schritte {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.bereich-einleitung {
+  color: var(--text-zart);
+  margin-bottom: 2rem;
+  max-width: 44em;
+}
+
+/* ---------- KARTEN "AUF EINEN BLICK" ---------- */
+.karten {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+.karte {
+  background: var(--hintergrund-karte);
+  border: 1px solid var(--linie);
+  border-radius: 16px;
+  padding: 1.6rem 1.4rem;
+}
+.karte-ikone { font-size: 1.8rem; display: block; margin-bottom: 0.6rem; }
+.karte p { color: var(--text-zart); font-size: 0.97rem; margin-top: 0.4rem; }
+.karte-link {
+  display: inline-block;
+  margin-top: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ---------- ANGEBOT / AUFKLAPPBAR ---------- */
+.angebots-block {
+  background: var(--hintergrund-karte);
+  border: 1px solid var(--linie);
+  border-radius: 18px;
+  padding: 1.8rem 2rem;
+  margin-bottom: 1.4rem;
+}
+
+.markierung {
+  display: inline-block;
+  background: var(--akzent-hell);
+  color: var(--akzent-dunkel);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.kurztext { color: var(--text-zart); margin: 0.6rem 0 1rem; max-width: 42em; }
+
+details {
+  border-top: 1px solid var(--linie);
+  padding-top: 0.9rem;
+}
+
+details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--akzent);
+  list-style: none;
+  user-select: none;
+}
+details summary::-webkit-details-marker { display: none; }
+details summary::before { content: "+ "; font-weight: 700; }
+details[open] summary::before { content: "– "; }
+
+.detailtext { padding-top: 0.8rem; }
+.detailtext p { margin-bottom: 0.9rem; }
+.detailtext ul { padding-left: 1.3rem; }
+.detailtext li { margin-bottom: 0.4rem; }
+
+/* ---------- ABLAUF ---------- */
+.schritte {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.4rem;
+}
+
+.schritt {
+  background: var(--hintergrund-karte);
+  border-radius: 16px;
+  padding: 1.6rem;
+  border: 1px solid var(--linie);
+}
+
+.schritt-nummer {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: var(--akzent);
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+.schritt p { color: var(--text-zart); font-size: 0.97rem; margin-top: 0.4rem; }
+
+/* ---------- ÜBER MICH ---------- */
+.bereich-ueber-mich {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 3rem;
+  align-items: center;
+}
+.ueber-mich-bild img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  box-shadow: 0 18px 40px rgba(47, 58, 52, 0.15);
+}
+
+/* ---------- FAQ ---------- */
+#fragen details {
+  background: var(--hintergrund-karte);
+  border: 1px solid var(--linie);
+  border-radius: 14px;
+  padding: 1.1rem 1.4rem;
+  margin-bottom: 0.8rem;
+  border-top: 1px solid var(--linie);
+}
+
+/* ---------- KONTAKT ---------- */
+.bereich-kontakt { padding-bottom: 6rem; }
+
+.kontakt-karten {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.2rem;
+  margin: 1.5rem 0 3rem;
+}
+
+.kontakt-karte {
+  background: var(--hintergrund-karte);
+  border: 1px solid var(--linie);
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.kontakt-gross {
+  display: inline-block;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+  margin: 0.4rem 0;
+}
+a.kontakt-gross:hover { color: var(--akzent); }
+.kontakt-zusatz { color: var(--text-zart); font-size: 0.9rem; }
+
+.kontakt-formular {
+  background: var(--hintergrund-karte);
+  border: 1px solid var(--linie);
+  border-radius: 18px;
+  padding: 2rem;
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.kontakt-formular label { font-weight: 600; margin-top: 0.6rem; }
+
+.kontakt-formular input[type="text"],
+.kontakt-formular input[type="email"],
+.kontakt-formular textarea {
+  font: inherit;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--linie);
+  border-radius: 10px;
+  background: var(--hintergrund);
+}
+.kontakt-formular input:focus,
+.kontakt-formular textarea:focus {
+  outline: 2px solid var(--akzent);
+  border-color: var(--akzent);
+}
+
+.einwilligung {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  font-size: 0.9rem;
+  color: var(--text-zart);
+  margin: 1rem 0;
+  font-weight: 400 !important;
+}
+
+.kontakt-formular .knopf { align-self: flex-start; }
+
+/* ---------- FUSSZEILE ---------- */
+.fusszeile {
+  background: var(--akzent-dunkel);
+  color: #e8efe9;
+  text-align: center;
+  padding: 2.5rem 5vw;
+  font-size: 0.95rem;
+}
+.fusszeile a { color: #cfe0d5; }
+.fusszeile .hinweis {
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  color: #b9cec1;
+  max-width: 46em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---------- KLEINE BILDSCHIRME ---------- */
+@media (max-width: 820px) {
+  .hero { grid-template-columns: 1fr; padding-top: 2.5rem; }
+  .hero-bild { order: -1; }
+  .hero-bild img { min-height: 220px; }
+  .bereich-ueber-mich { grid-template-columns: 1fr; }
+  .ueber-mich-bild { max-width: 380px; }
+  .kopfzeile { justify-content: center; }
+  .nav { justify-content: center; }
+}
