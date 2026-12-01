@@ -87,13 +87,19 @@ a { color: var(--akzent); }
   position: relative;
   padding: 6rem 5vw;
   background:
-    linear-gradient(rgba(38, 44, 41, 0.58), rgba(38, 44, 41, 0.72)),
+    linear-gradient(rgba(38, 44, 41, 0.28), rgba(38, 44, 41, 0.46)),
     url("../bilder/hero.jpg") center / cover no-repeat,
     var(--akzent-dunkel);
   color: #f4f2ec;
 }
 
 .hero-inhalt { max-width: 760px; }
+
+.hero-inhalt h1,
+.hero-inhalt .hero-absatz,
+.hero-inhalt .ueberschrift-klein {
+  text-shadow: 0 1px 8px rgba(20, 24, 22, 0.45);
+}
 
 .ueberschrift-klein {
   text-transform: uppercase;
@@ -401,6 +407,23 @@ a.kontakt-gross:hover { color: var(--akzent); }
   max-width: 46em;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* ---------- MARMOR-ANMUTUNG (Ihr Praxisschild) ----------
+   Sobald Sie eine Datei "marmor.jpg" in den Ordner "bilder" hochladen,
+   erscheint die Marmorierung dezent in den Kartenflächen. Ohne diese
+   Datei bleibt das Design unverändert. */
+.karte,
+.angebots-block,
+.schritt,
+.kontakt-karte,
+.kontakt-formular,
+#fragen details {
+  background-image:
+    linear-gradient(rgba(253, 252, 250, 0.93), rgba(253, 252, 250, 0.93)),
+    url("../bilder/marmor.jpg");
+  background-size: cover;
+  background-position: center;
 }
 
 /* ---------- KLEINE BILDSCHIRME ---------- */
