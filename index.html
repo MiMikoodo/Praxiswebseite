@@ -371,6 +371,9 @@
         <h3>📞 Anrufen</h3>
         <a class="kontakt-gross" href="tel:+4991315082433">09131 / 5082433</a>
         <p class="kontakt-zusatz">Bei Interesse an einem Therapieplatz oder der Diagnostik.</p>
+        <p class="kontakt-zusatz"><strong>Bitte beachten Sie:</strong> Da ich während der Therapiezeiten
+        am Telefon nicht durchgehend erreichbar bin, empfehle ich Ihnen, mir vorzugsweise
+        eine <a href="mailto:woweruhn.praxis@gmail.com">E-Mail</a> zu schreiben.</p>
       </div>
       <div class="kontakt-karte">
         <h3>✉️ Schreiben</h3>
@@ -395,6 +398,11 @@
       die Zukunft widerrufen, z. B. per E-Mail an
       <a href="mailto:woweruhn.praxis@gmail.com">woweruhn.praxis@gmail.com</a>.
     </div>
+
+    <p class="platzhalter">⚠ Nur für Sie, bis die Website offiziell startet: Damit Nachrichten aus
+    diesem Formular ankommen, muss noch der kostenlose Formspree-Code eingetragen werden
+    (Schritt-für-Schritt in der Datei ANLEITUNG.md, Teil 3). Bis dahin sendet das Formular
+    noch nicht – Telefon und E-Mail funktionieren bereits.</p>
 
     <form class="kontakt-formular" action="https://formspree.io/f/XXXXXXXX" method="POST">
       <label for="name">Ihr Name</label>
@@ -422,6 +430,29 @@
     </p>
     <p class="hinweis">Bei akuten Krisen wenden Sie sich bitte an die Telefonseelsorge: <strong>0800 111 0 111</strong> (kostenlos, rund um die Uhr) oder den ärztlichen Bereitschaftsdienst: <strong>116 117</strong>.</p>
   </footer>
+
+  <!-- ========= DATENSCHUTZ-HINWEIS (Popup beim ersten Öffnen) ========= -->
+  <div class="cookie-hinweis" id="cookie-hinweis" hidden>
+    <p>
+      <strong>Diese Website ist datenschutzfreundlich:</strong> Es werden keine Cookies gesetzt,
+      kein Tracking eingesetzt und keine Daten zu Werbezwecken gesammelt.
+      Details: <a href="datenschutz.html">Datenschutzerklärung</a>.
+    </p>
+    <button type="button" id="cookie-ok" class="knopf knopf-haupt">Verstanden</button>
+  </div>
+
+  <script>
+    (function () {
+      var hinweis = document.getElementById('cookie-hinweis');
+      if (!localStorage.getItem('datenschutzhinweis-gelesen')) {
+        hinweis.hidden = false;
+      }
+      document.getElementById('cookie-ok').addEventListener('click', function () {
+        localStorage.setItem('datenschutzhinweis-gelesen', '1');
+        hinweis.hidden = true;
+      });
+    })();
+  </script>
 
 </body>
 </html>
