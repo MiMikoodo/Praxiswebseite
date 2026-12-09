@@ -95,7 +95,7 @@ a:visited { color: #4b3550; }
   padding: 6rem 5vw;
   background:
     linear-gradient(rgba(38, 44, 41, 0.28), rgba(38, 44, 41, 0.46)),
-    url("../bilder/hero.jpg") center / cover no-repeat,
+    url("../bilder/hero.jpg") center bottom / cover no-repeat,
     var(--akzent-dunkel);
   color: #f4f2ec;
 }
@@ -615,11 +615,12 @@ p.platzhalter {
 
 /* ---------- KLEINE BILDSCHIRME ---------- */
 @media (max-width: 820px) {
-  .hero { min-height: 56vh; padding: 4rem 5vw; }
+  .hero { min-height: 64vh; padding: 4rem 5vw; }
   .bereich-ueber-mich { grid-template-columns: 1fr; }
   .ueber-mich-bild { max-width: 380px; }
-  .kopfzeile { justify-content: center; }
-  .nav { justify-content: center; }
+  .kopfzeile { justify-content: center; padding: 0.7rem 4vw; gap: 0.5rem; }
+  .nav { justify-content: center; gap: 0.9rem 1rem; }
+  .nav a { font-size: 0.92rem; }
   .modal { padding: 0.8rem; }
   .modal-box { padding: 1.1rem 1.2rem 1.6rem; }
 }
