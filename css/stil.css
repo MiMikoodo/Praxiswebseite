@@ -95,7 +95,7 @@ a:visited { color: #4b3550; }
   padding: 6rem 5vw;
   background:
     linear-gradient(rgba(38, 44, 41, 0.28), rgba(38, 44, 41, 0.46)),
-    url("../bilder/hero.jpg") center 90% / cover no-repeat,
+    url("../bilder/hero.jpg") center 78% / cover no-repeat,
     var(--akzent-dunkel);
   color: #f4f2ec;
 }
