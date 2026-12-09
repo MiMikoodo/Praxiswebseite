@@ -1,0 +1,72 @@
+# PROJEKT-NOTIZ (für zukünftige Bearbeitungssitzungen)
+
+Diese Datei ist das „Gedächtnis" des Projekts. **Bitte zuerst lesen, bevor Änderungen
+an der Website gemacht werden.** Die Nutzerin hat keine Programmierkenntnisse – alle
+Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
+
+---
+
+## Projekt
+
+- Website der **Psychotherapeutischen Privatpraxis Woweruhn** (Yvonne Woweruhn,
+  Psych. M.Sc., tiefenpsychologisch fundiert, Erlangen), Schwerpunkt Gruppentherapie.
+- Liegt auf **GitHub Pages**: https://mimikoodo.github.io/Praxiswebseite/
+- **Repository:** `MiMikoodo/Praxiswebseite` (public), Branch `main`,
+  **SHA-256-Repository** (wichtig bei Commits, siehe unten).
+- Betreiberin des GitHub-Kontos: **MiMikoodo** (E-Mail: yvowo@yahoo.de).
+- Die Website ist in der **Bauphase**: Alle Seiten tragen `<meta name="robots"
+  content="noindex, nofollow">`, damit Google sie (noch) nicht findet.
+  Beim offiziellen Start auf ALLEN Seiten entfernen!
+
+## Technik-Regeln (in dieser Umgebung erarbeitet – beachten!)
+
+- Arbeiten: Repo nach `/tmp/push` klonen, dort ändern, committen, pushen.
+- **Commit IMMER mit `--no-gpg-sign`**, sonst schlägt der Push fehl (Signatur → HTTP 403).
+- Nicht möglich/blockiert: `git remote add`, `gh api`-Mutationen (POST/PUT/PATCH), `curl`.
+- **Ordner `bilder/` NIEMALS löschen, leeren oder umbenennen** – enthält die Fotos der
+  Nutzerin (hero.jpg = Bäume fürs Hero, portrait.jpg = Portrait, hintergrund.jpg = ihr
+  Marmor-Bild mit Web-Kopie hintergrund-web.jpg, gruppe.png = Original Gruppenbild mit
+  bearbeiteter Web-Kopie gruppe-web.jpg). Neue Bilddateien ergänzen ist erlaubt.
+- Die Nutzerin lädt Dateien über die GitHub-Weboberfläche hoch
+  (Add file → Upload files → **Commit changes** – letzteres nicht vergessen).
+- Nach jeder CSS-Änderung: **Cache-Buster erhöhen** (`css/stil.css?v=N` in allen
+  HTML-Dateien um 1 hochzählen), sonst sieht die Nutzerin alte Designs.
+- Nutzerin kann nur via Weboberfläche: bearbeiten lassen = Dateien hier ändern + pushen.
+
+## Gestaltung (fest vereinbart)
+
+- Farbwelt: **Malve = mitteldunkles Lila** (#71566e / dunkel #59465a, hell #eadfe9),
+  Altrosa-Töne (#eae0dc, #ece3e0, Kacheln #faf6f4), Titel #4e3f4d.
+  WICHTIG: Die Nutzerin versteht unter „Mauve" LILA, **nicht braun** – nicht erneut
+  Richtung Braun abweichen.
+- Hero oben = Bäume (hero.jpg), leicht abgedunkelt (0.28/0.46), helle Schrift.
+- Marmor (hintergrund-web.jpg) = Hintergrund der „Zwei Wege"-Kacheln mit hellem
+  Schleier (0.72). **Nicht** als Hero verwenden (wurde schon einmal versehentlich
+  vertauscht und zurückgesetzt).
+- Struktur: index.html (nur zwei schlanke Weg-Kacheln ohne Unterteilungen: „Für
+  Patientinnen und Patienten" → therapie.html; „Berufliche Zusammenarbeit" →
+  supervision.html), dazu Unterseiten therapie/diagnostik/supervision/balintgruppen/
+  kostenerstattung + impressum/datenschutz. FAQ steht auf therapie.html.
+- Datenschutz-Erklärung öffnet als **Popup-Modal** auf jeder Seite (Link mit
+  `data-ds-modal`); datenschutz.html zusätzlich mit „× Fenster schließen"-Knopf.
+- Kontaktformular: **Formspree, Code `xbgoveva`, getestet und funktionsfähig.**
+- Gruppenbild auf therapie.html: gruppe-web.jpg (zugeschnitten, Wände warmes Greige,
+  Boden warmes Holz, entsättigt). Objekte hinzufügen/wegretuschieren ist mit den
+  vorhandenen Mitteln NICHT möglich – nur Zuschnitt/Farbe/Helligkeit.
+
+## Offene Punkte (Stand: letzte Sitzung)
+
+1. **Impressum:** 3 gelbe Platzhalter (Landespsychotherapeutenkammer mit Anschrift,
+   Link zur Berufsordnung, Aufsichtsbehörde) – Nutzerin fragt bei der Kammer an.
+2. **Barrierefreiheit:** Hinweis formuliert, aber gelb markiert – wartet auf finale
+   Freigabe der Nutzerin (schmale Eingangstür, ca. 10 cm Schwelle).
+3. **Beim Start:** noindex auf allen Seiten entfernen, ggf. Search Console + Domain.
+4. Praxisbilder (Raum/Praxis) will die Nutzerin später evtl. ergänzen.
+5. Gemeinsame Aufgabenliste: **TODO-CHECKLISTE.md** (im Repo) – dort aktuellen Stand pflegen.
+
+## Umgang mit der Nutzerin
+
+- Sie ist Psychotherapeutin ohne Technik-Erfahrung: Jargon vermeiden, alles als
+  nummerierte Schritte erklären, Fachbegriffe kurz übersetzen.
+- Designs gern mit Begründung vorstellen und Alternativen anbieten; sie entscheidet.
+- Sie testet selbst (Formulare, Handy-Ansicht) und gibt Rückmeldung in Stichpunkten.
