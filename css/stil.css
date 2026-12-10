@@ -629,7 +629,17 @@ p.platzhalter {
 @media (max-width: 820px) {
   .hero { min-height: 56vh; padding: 4rem 5vw; }
   .bereich-ueber-mich { grid-template-columns: 1fr; }
-  .ueber-mich-bild { max-width: 380px; }
+  .ueber-mich-bild { max-width: 250px; margin: 0 auto; }
+  .ueber-mich-bild img { min-height: 0; }
+  .weg { padding: 1.6rem 1.2rem; }
+  .weg-ikone { font-size: 1.4rem; margin-bottom: 0.6rem; }
+  .weg h3 { font-size: 1.05rem; line-height: 1.35; overflow-wrap: break-word; }
+  .einwilligung { font-size: 0.85rem; }
+  .einwilligung-details {
+    display: block;
+    margin-top: 0.35rem;
+    padding-left: calc(1.1em + 0.6rem);
+  }
   .kopfzeile { justify-content: center; }
   .nav { justify-content: center; }
   .modal { padding: 0.8rem; }
