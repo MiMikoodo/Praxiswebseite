@@ -89,6 +89,10 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
    diagnostik.html, supervision.html, balintgruppen.html, kostenerstattung.html)
    bleiben im Repo UND online erreichbar (direkte URL), nur verlinkt sind sie nicht.
    Zum Freischalten später: Links in index.html zurück auf die Unterseiten setzen.
+   AUCH DEAKTIVIERT (auf Wunsch, Seite wird überarbeitet): Links auf
+   kostenerstattung.html in index.html (Hinweiszeile) und therapie.html (FAQ)
+   zeigen auf im-aufbau.html. Freischalten: href="im-aufbau.html" wieder auf
+   href="kostenerstattung.html" setzen (2 Stellen).
 7. **Startseite aktuell:** Hero nur noch "Kontakt aufnehmen"-Button ("Mein Angebot"
    entfernt), Hero-Textblock leicht nach oben verschoben (top: -1.6rem),
    Patienten-Kachel mit Baendchen "Freie Therapieplätze in der Gruppe" (.weg-flagge).
@@ -109,13 +113,13 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     kein Beschneiden), kleiner und flacher gekippt als die 45deg-Version.
     MOBIL: Grafik ausgeblendet, stattdessen CSS-Text-Band .weg-flagge-text
     (Rosa #ef9db2, Schrift Hellblau #e9f5fb, GERADE Enden, kein Halbrund),
-    ragt über die Kachel hinaus (top -0.85rem, min-width 100%+1.4rem,
-    rotate -1.5deg, .weg mobil overflow: visible) – bleibt aber im Bildschirm.
-    Erste Version (innerhalb der Kachel) wirkte laut Nutzerin "gar kein Banner"
-    und war abgeschnitten; Überstand-Version noch nicht von ihr geprüft. Nutzerin hat den neuen Zustand noch NICHT
+    ragt über die Kachel hinaus (top -0.85rem, min-width 100%+0.4rem,
+    max-width 100vw-1.2rem, rotate -2.5deg = links unten/rechts oben,
+    .weg mobil overflow: visible). → Von der Nutzerin als GUT bestätigt
+    (nach Überstand-Fix: rutschte vorher links aus dem Bild). Nutzerin hat den neuen Zustand noch NICHT
     gesehen – Feinjustierung (Position/Größe) wahrscheinlich nötig.
     3D-S-Kurve und zackige/halbrunde Enden sind verworfen.
-11. **Cache-Buster aktuell: v17** in allen 9 HTML-Seiten.
+11. **Cache-Buster aktuell: v18** in allen 9 HTML-Seiten.
 12. **TODO-CHECKLISTE.md** wurde auf den neuen Stand umgeschrieben (Formular raus,
     Domain-Block ergänzt, Unterseiten nur direkt per URL testbar).
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →
