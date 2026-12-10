@@ -275,21 +275,24 @@ a.weg:hover {
   transform: translateY(-2px);
 }
 
-/* Hinweis-Baendchen auf Kacheln (z. B. freie Therapieplaetze) */
+/* Hinweis-Banner auf Kacheln (z. B. freie Therapieplaetze) - Band im Clip-Art-Stil
+   mit eingekerbten Enden, leicht schraeg, innen unter der Ueberschrift */
 .weg-flagge {
-  position: absolute;
-  top: -0.95rem;
-  left: 50%;
-  transform: translateX(-50%) rotate(-2deg);
+  display: inline-block;
+  margin-top: 1rem;
   background: var(--akzent);
   color: #fff;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.02em;
-  padding: 0.32rem 0.9rem;
-  border-radius: 999px;
-  box-shadow: 0 4px 12px rgba(60, 45, 60, 0.25);
-  white-space: nowrap;
+  line-height: 1.35;
+  text-align: center;
+  padding: 0.5rem 1.4rem;
+  max-width: 92%;
+  white-space: normal;
+  overflow-wrap: break-word;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 0.6rem) 50%, 100% 100%, 0 100%, 0.6rem 50%);
+  transform: rotate(-2deg);
 }
 
 .weg-ikone {
@@ -669,6 +672,7 @@ p.platzhalter {
 
 .weg-ikone { font-size: 1.4rem; margin-bottom: 0.6rem; }
   .weg h3 { font-size: 1.05rem; line-height: 1.35; overflow-wrap: break-word; }
+  .weg-flagge { font-size: 0.66rem; padding: 0.35rem 0.8rem; margin-top: 0.7rem; }
   .einwilligung { font-size: 0.85rem; }
   .einwilligung-details {
     display: block;
