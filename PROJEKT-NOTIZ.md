@@ -60,6 +60,9 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
 - Gruppenbild auf therapie.html: gruppe-web.jpg (zugeschnitten, Wände warmes Greige,
   Boden warmes Holz, entsättigt). Objekte hinzufügen/wegretuschieren ist mit den
   vorhandenen Mitteln NICHT möglich – nur Zuschnitt/Farbe/Helligkeit.
+- IONOS-DNS-Anleitung wurde der Nutzerin geschickt (A-Records 185.199.108-111.153
+  für tiefenpsychologie-erlangen.de, CNAME www → mimikoodo.github.io, dann GitHub
+  Settings → Pages → Custom domain, Enforce HTTPS).
 
 ## Offene Punkte (Stand: letzte Sitzung)
 
@@ -85,6 +88,19 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
 8. **Datenschutz-Modal:** nur noch EIN Schließen-Knopf (unten, knopf-haupt);
    oberer "× Fenster schließen"-Knopf auf allen Seiten entfernt (Escape und
    Klick-daneben funktionieren weiterhin).
+9. **Datenschutz-SEITE (datenschutz.html):** "× Fenster schließen"-Button
+   (window.close) entfernt; stattdessen "← Zurück zur Startseite" OBEN und UNTEN.
+   Im Modal blendet der Zurück-Link automatisch aus (Klasse .zurueck wird beim
+   Injizieren entfernt).
+10. **Wimpelband final:** gerades Band mit zackigen Enden (clip-path), Rosa
+    #ef9db2 (aus Hero-Sonnenuntergangston abgeleitet), Schrift Hellblau #e9f5fb,
+    leicht schräg (rotate -1.5deg), große Innenabstände, damit Text nie in die
+    Zacken läuft (Handy-Falle). 3D-S-Kurven-Variante wurde getestet und verworfen
+    (Text ließ sich nicht sauber einbetten). Alternative: echte PNG-Grafik als
+    Band möglich, wenn Nutzerin eine hochlädt.
+11. **Cache-Buster aktuell: v13** in allen 9 HTML-Seiten.
+12. **TODO-CHECKLISTE.md** wurde auf den neuen Stand umgeschrieben (Formular raus,
+    Domain-Block ergänzt, Unterseiten nur direkt per URL testbar).
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →
    mimikoodo.github.io) + GitHub Pages Custom domain + Enforce HTTPS – Anleitung
    an Nutzerin noch ausstehend.
