@@ -650,7 +650,7 @@ p.platzhalter {
   .bereich-ueber-mich { grid-template-columns: 1fr; }
   .ueber-mich-bild { max-width: 250px; margin: 0 auto; }
   .ueber-mich-bild img { min-height: 0; }
-  .weg { padding: 1.6rem 1.2rem; }
+  .weg { padding: 1.6rem 1.2rem; overflow: visible; }
   .weg-ikone { font-size: 1.4rem; margin-bottom: 0.6rem; }
   .weg h3 { font-size: 1.05rem; line-height: 1.35; overflow-wrap: break-word; }
   /* Mobil: diagonale Grafik ausblenden, stattdessen gut lesbares gerades
@@ -659,17 +659,21 @@ p.platzhalter {
   .weg-flagge-text {
     display: block;
     position: absolute;
-    top: 1rem;
+    top: -0.85rem;
     left: 50%;
-    transform: translateX(-50%);
+    width: max-content;
+    min-width: calc(100% + 1.4rem);
+    transform: translateX(-50%) rotate(-1.5deg);
     background: #ef9db2;
     color: #e9f5fb;
     font-size: 0.8rem;
     font-weight: 600;
     letter-spacing: 0.02em;
+    text-align: center;
     padding: 0.4rem 1rem;
     border-radius: 0;
     white-space: nowrap;
+    box-shadow: 0 4px 10px rgba(60, 45, 60, 0.22);
   }
   .einwilligung { font-size: 0.85rem; }
   .einwilligung-details {
