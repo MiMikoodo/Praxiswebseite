@@ -14,6 +14,13 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
 - **Repository:** `MiMikoodo/Praxiswebseite` (public), Branch `main`,
   **SHA-256-Repository** (wichtig bei Commits, siehe unten).
 - Betreiberin des GitHub-Kontos: **MiMikoodo** (E-Mail: yvowo@yahoo.de).
+- **Eigene Domain seit letzter Sitzung:** `tiefenpsychologie-erlangen.de` (bei IONOS
+  registriert), Praxis-E-Mail: **mail@tiefenpsychologie-erlangen.de** (IONOS-Postfach).
+  Formular-Empfang noch überprüfen (Formspree-Konto). Umstellung Website-E-Mail ist
+  erledigt; DNS/Custom-Domain-Setup: Nutzerin trägt bei IONOS die GitHub-Pages-A-Records
+  (185.199.108-111.153) und CNAME www → mimikoodo.github.io ein, dann in GitHub
+  Settings → Pages → Custom domain `tiefenpsychologie-erlangen.de` hinterlegen
+  (GitHub erstellt die CNAME-Datei selbst), danach Enforce HTTPS.
 - Die Website ist in der **Bauphase**: Alle Seiten tragen `<meta name="robots"
   content="noindex, nofollow">`, damit Google sie (noch) nicht findet.
   Beim offiziellen Start auf ALLEN Seiten entfernen!

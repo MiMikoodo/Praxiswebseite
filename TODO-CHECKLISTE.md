@@ -27,7 +27,7 @@ GitHub-Editor ankreuzen: `- [ ]` ändern in `- [x]` (Stift-Symbol → ändern �
 
 ## Block 3 – Kontakt & Formular
 
-- [ ] Testnachricht über das Formular schicken → kommt sie in woweruhn.praxis@gmail.com an? (Formspree-Bestätigung war ja schon erfolgt – nochmal testen)
+- [ ] Testnachricht über das Formular schicken → kommt sie in mail@tiefenpsychologie-erlangen.de an? (Formspree-Bestätigung war ja schon erfolgt – nochmal testen)
 - [ ] Prüfen: In welcher Mail-Ordnung landen die Nachrichten (auch Spam-Ordner beobachten)?
 - [ ] Datenschutz-Link im Formular: öffnet sich das Popup? Lässt es sich schließen (Knopf, Klick daneben, Escape)?
 - [ ] Telefonnummer auf der Seite und `tel:`-Link am Handy testen
