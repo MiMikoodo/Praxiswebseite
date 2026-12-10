@@ -277,12 +277,13 @@ a.weg:hover {
 
 /* Wimpel-Banner als Grafik (transparentes PNG, GERADE Enden, mit Falten =
    3D-Banner-Optik), waagrecht mittig in der Kachel oberhalb der
-   Ueberschrift. Enden gekuerzt (wimpel-kurz.png), Breite 70%, top 10%. */
+   Ueberschrift. Enden gekuerzt (wimpel-kurz.png); 66% Breite ergibt bei
+   der kurzen Grafik dieselbe Bandhoehe wie frueher 80% bei der langen. */
 .weg-flagge-grafik {
   position: absolute;
   top: 10%;
   left: 50%;
-  width: 70%;
+  width: 66%;
   height: auto;
   margin: 0;
   border-radius: 0;
