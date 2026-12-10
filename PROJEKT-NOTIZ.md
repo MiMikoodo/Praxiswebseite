@@ -66,8 +66,15 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
 
 ## Offene Punkte (Stand: letzte Sitzung)
 
-1. **Impressum:** 3 gelbe Platzhalter (Landespsychotherapeutenkammer mit Anschrift,
-   Link zur Berufsordnung, Aufsichtsbehörde) – Nutzerin fragt bei der Kammer an.
+1. **Impressum: FERTIG (diese Sitzung erledigt):** Alle 3 Platzhalter ersetzt.
+   Kammer = Psychotherapeutenkammer Bayern (PTK Bayern), Birketweg 30, 80639
+   München, Körperschaft des öffentlichen Rechts (Tel. 089 51 55 55-0,
+   info@ptk-bayern.de). Berufsbezeichnung „Psychologische Psychotherapeutin“,
+   Approbation verliehen in der Bundesrepublik Deutschland. Berufsordnung-Link
+   (PDF der PTK Bayern) + Berufsrecht-Seite verlinkt. Als Berufsaufsicht ist die
+   PTK Bayern selbst eingetragen (gesetzliche Berufsaufsicht nach HKaG, lt.
+   Kammer-Seite „Beschwerden und Berufsaufsicht“). → Nutzerin soll das
+   noch kurz bei der Kammer bestätigen lassen (E-Mail genügt).
 2. **Barrierefreiheit:** Hinweis formuliert, aber gelb markiert – wartet auf finale
    Freigabe der Nutzerin (schmale Eingangstür, ca. 10 cm Schwelle).
 3. **Beim Start:** noindex auf allen Seiten entfernen, ggf. Search Console + Domain.
