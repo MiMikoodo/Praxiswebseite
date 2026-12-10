@@ -69,8 +69,10 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
    Freigabe der Nutzerin (schmale Eingangstür, ca. 10 cm Schwelle).
 3. **Beim Start:** noindex auf allen Seiten entfernen, ggf. Search Console + Domain.
 4. Praxisbilder (Raum/Praxis) will die Nutzerin später evtl. ergänzen.
-5. **Formspree:** Empfänger-Adresse im Formspree-Konto prüfen (soll
-   mail@tiefenpsychologie-erlangen.de sein); Formular-Code xbgoveva ist eingebaut.
+5. **Kontaktformular wurde auf Wunsch der Nutzerin ENTFERNT** (Stand: letzte
+   Sitzung, Commit nach e28c8d3): Kontakt läuft nur noch über Telefon/E-Mail-Karten.
+   Formspree wird nicht mehr genutzt; das CSS für Formulare (.kontakt-formular,
+   .einwilligung) bleibt ungenutzt in stil.css, falls das Formular später zurückkommt.
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →
    mimikoodo.github.io) + GitHub Pages Custom domain + Enforce HTTPS – Anleitung
    an Nutzerin noch ausstehend.
