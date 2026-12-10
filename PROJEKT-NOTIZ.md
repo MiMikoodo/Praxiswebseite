@@ -111,7 +111,7 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     – Fehlversuch ohne 3D-Optik) und **wimpel-3d.png** (1048x301, AKTIV:
     Zackenspitzen entfernt, Faltung/3D-Optik bleibt, gerade Enden).
     Desktop: WAAGRECHT mittig, IN der Kachel oberhalb der Ueberschrift
-    (top 10% / left 50% / translateX(-50%) / width 70%). Grafik jetzt
+    (top 10% / left 50% / translateX(-50%) / width 66% = gleiche Bandhoehe wie ehemals 80% bei der langen Grafik). Grafik jetzt
     **wimpel-kurz.png** (868x301 – Enden nochmal 90px je Seite gekuerzt,
     3D-Falten bleiben; wimpel-3d.png = laengere Vorstufe). Entwicklung:
     schraeg (-45/-35deg) verworfen -> waagrecht auf Kachelkante (top -8%)
@@ -129,7 +129,7 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     vorher Hellblau #e9f5fb). Nutzerin hat den neuen Zustand noch NICHT
     gesehen – Feinjustierung (Position/Größe) wahrscheinlich nötig.
     3D-S-Kurve und zackige/halbrunde Enden sind verworfen.
-11. **Cache-Buster aktuell: v25** in allen 9 HTML-Seiten.
+11. **Cache-Buster aktuell: v26** in allen 9 HTML-Seiten.
 12. **TODO-CHECKLISTE.md** wurde auf den neuen Stand umgeschrieben (Formular raus,
     Domain-Block ergänzt, Unterseiten nur direkt per URL testbar).
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →
