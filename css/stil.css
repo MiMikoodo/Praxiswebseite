@@ -258,6 +258,7 @@ a.knopf-zweit:visited { color: var(--akzent); }
   justify-content: center;
   text-align: center;
   aspect-ratio: 1 / 1;
+  overflow: hidden;
   background: var(--hintergrund-karte);
   border: 1px solid var(--linie);
   border-radius: 18px;
@@ -275,14 +276,22 @@ a.weg:hover {
   transform: translateY(-2px);
 }
 
-/* Wimpel-Banner als Grafik (transparentes PNG) auf der Patienten-Kachel */
+/* Wimpel-Banner als Grafik (transparentes PNG, gerade Enden), diagonal
+   ueber die linke obere Ecke der Patienten-Kachel; Enden werden von den
+   Kachelraendern abgeschnitten (.weg hat overflow: hidden) */
 .weg-flagge-grafik {
-  display: block;
-  width: 86%;
+  position: absolute;
+  top: 5%;
+  left: -52%;
+  width: 100%;
   height: auto;
-  margin-top: 1.1rem;
+  margin: 0;
   border-radius: 0;
+  transform: rotate(-45deg);
 }
+
+/* Mobiles Text-Band (nur auf kleinen Bildschirmen sichtbar) */
+.weg-flagge-text { display: none; }
 
 .weg-ikone {
   display: block;
@@ -642,26 +651,26 @@ p.platzhalter {
   .ueber-mich-bild { max-width: 250px; margin: 0 auto; }
   .ueber-mich-bild img { min-height: 0; }
   .weg { padding: 1.6rem 1.2rem; }
-  /* Hinweis-Baendchen auf Kacheln (z. B. freie Therapieplaetze) */
-.weg-flagge {
-  position: absolute;
-  top: -0.95rem;
-  left: 50%;
-  transform: translateX(-50%) rotate(-2deg);
-  background: var(--akzent);
-  color: #fff;
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  padding: 0.32rem 0.9rem;
-  border-radius: 999px;
-  box-shadow: 0 4px 12px rgba(60, 45, 60, 0.25);
-  white-space: nowrap;
-}
-
-.weg-ikone { font-size: 1.4rem; margin-bottom: 0.6rem; }
+  .weg-ikone { font-size: 1.4rem; margin-bottom: 0.6rem; }
   .weg h3 { font-size: 1.05rem; line-height: 1.35; overflow-wrap: break-word; }
-  .weg-flagge-grafik { width: 90%; margin-top: 0.8rem; }
+  /* Mobil: diagonale Grafik ausblenden, stattdessen gut lesbares gerades
+     Text-Band mit GERADEN Enden (keine Halbrund-Ecken) */
+  .weg-flagge-grafik { display: none; }
+  .weg-flagge-text {
+    display: block;
+    position: absolute;
+    top: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ef9db2;
+    color: #e9f5fb;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 0.4rem 1rem;
+    border-radius: 0;
+    white-space: nowrap;
+  }
   .einwilligung { font-size: 0.85rem; }
   .einwilligung-details {
     display: block;
