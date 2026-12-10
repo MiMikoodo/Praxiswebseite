@@ -111,7 +111,9 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     – Fehlversuch ohne 3D-Optik) und **wimpel-3d.png** (1048x301, AKTIV:
     Zackenspitzen entfernt, Faltung/3D-Optik bleibt, gerade Enden).
     Desktop: WAAGRECHT mittig, IN der Kachel oberhalb der Ueberschrift
-    (top 7% / left 50% / translateX(-50%) / width 80%). Entwicklung:
+    (top 7% / left 50% / translateX(-50%) / width 70%). Grafik jetzt
+    **wimpel-kurz.png** (868x301 – Enden nochmal 90px je Seite gekuerzt,
+    3D-Falten bleiben; wimpel-3d.png = laengere Vorstufe). Entwicklung:
     schraeg (-45/-35deg) verworfen -> waagrecht auf Kachelkante (top -8%)
     -> auf Wunsch "ein Stueck weiter runter, ueber der Schrift".
     (Vorangegangene schraege Varianten wurden von der Nutzerin verworfen.)
@@ -122,10 +124,12 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     kachelbreit, KEIN seitlicher Überstand, KEIN white-space:nowrap –
     Ursache des linken Abschneidens war vermutlich Schrift-Zoom des Handys:
     nowrap-Text wuchs ueber den Bildrand; jetzt darf der Text umbrechen),
-    rotate -3.5deg = links unten/rechts oben, .weg mobil overflow: visible. Nutzerin hat den neuen Zustand noch NICHT
+    rotate -3.5deg = links unten/rechts oben, .weg mobil overflow: visible.
+    Mobile Schriftfarbe: MALVE var(--akzent) auf Rosa-Band (Nutzerin-Wunsch;
+    vorher Hellblau #e9f5fb). Nutzerin hat den neuen Zustand noch NICHT
     gesehen – Feinjustierung (Position/Größe) wahrscheinlich nötig.
     3D-S-Kurve und zackige/halbrunde Enden sind verworfen.
-11. **Cache-Buster aktuell: v23** in allen 9 HTML-Seiten.
+11. **Cache-Buster aktuell: v24** in allen 9 HTML-Seiten.
 12. **TODO-CHECKLISTE.md** wurde auf den neuen Stand umgeschrieben (Formular raus,
     Domain-Block ergänzt, Unterseiten nur direkt per URL testbar).
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →
