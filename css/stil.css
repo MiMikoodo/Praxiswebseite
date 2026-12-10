@@ -277,11 +277,11 @@ a.weg:hover {
 
 /* Wimpel-Banner als Grafik (transparentes PNG, GERADE Enden, mit Falten =
    3D-Banner-Optik), waagrecht mittig ueber der Patienten-Kachel, liegt auf
-   der oberen Kante auf. Position/Groesse per Probe-Rendering abgestimmt
-   (Breite 80%, top -8%). */
+   liegt in der Kachel oberhalb der Ueberschrift. Position/Groesse per
+   Probe-Rendering abgestimmt (Breite 80%, top 7%). */
 .weg-flagge-grafik {
   position: absolute;
-  top: -8%;
+  top: 7%;
   left: 50%;
   width: 80%;
   height: auto;
@@ -660,7 +660,7 @@ p.platzhalter {
   .weg-flagge-text {
     display: block;
     position: absolute;
-    top: -0.3rem;
+    top: 0.6rem;
     left: 50%;
     width: 100%;
     transform: translateX(-50%) rotate(-3.5deg);
