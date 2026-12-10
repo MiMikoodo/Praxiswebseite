@@ -660,11 +660,9 @@ p.platzhalter {
   .weg-flagge-text {
     display: block;
     position: absolute;
-    top: -0.85rem;
+    top: -0.3rem;
     left: 50%;
-    width: max-content;
-    min-width: 100%;
-    max-width: calc(100vw - 2rem);
+    width: 100%;
     transform: translateX(-50%) rotate(-3.5deg);
     background: #ef9db2;
     color: #e9f5fb;
@@ -672,9 +670,8 @@ p.platzhalter {
     font-weight: 600;
     letter-spacing: 0.02em;
     text-align: center;
-    padding: 0.4rem 1rem;
+    padding: 0.4rem 0.6rem;
     border-radius: 0;
-    white-space: nowrap;
     box-shadow: 0 4px 10px rgba(60, 45, 60, 0.22);
   }
   .einwilligung { font-size: 0.85rem; }
