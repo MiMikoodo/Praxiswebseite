@@ -108,7 +108,10 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     Kachelränder und werden dort abgeschnitten (.weg hat overflow: hidden).
     MOBIL: Grafik ausgeblendet, stattdessen CSS-Text-Band .weg-flagge-text
     (Rosa #ef9db2, Schrift Hellblau #e9f5fb, GERADE Enden, kein Halbrund),
-    centered oben in der Kachel. Nutzerin hat den neuen Zustand noch NICHT
+    ragt über die Kachel hinaus (top -0.85rem, min-width 100%+1.4rem,
+    rotate -1.5deg, .weg mobil overflow: visible) – bleibt aber im Bildschirm.
+    Erste Version (innerhalb der Kachel) wirkte laut Nutzerin "gar kein Banner"
+    und war abgeschnitten; Überstand-Version noch nicht von ihr geprüft. Nutzerin hat den neuen Zustand noch NICHT
     gesehen – Feinjustierung (Position/Größe) wahrscheinlich nötig.
     3D-S-Kurve und zackige/halbrunde Enden sind verworfen.
 11. **Cache-Buster aktuell: v15** in allen 9 HTML-Seiten.
