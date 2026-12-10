@@ -96,7 +96,7 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
    b) therapie.html FAQ: Link zeigt noch auf im-aufbau.html (1 Stelle).
 7. **Startseite aktuell:** Hero nur noch "Kontakt aufnehmen"-Button ("Mein Angebot"
    entfernt), Hero-Textblock leicht nach oben verschoben (top: -1.6rem),
-   Patienten-Kachel mit Baendchen "Freie Therapieplätze in der Gruppe" (.weg-flagge).
+   Patienten-Kachel (Titel jetzt "Patientinnen und Patienten", ohne "Für") mit Wimpel-Grafik.
 8. **Datenschutz-Modal:** nur noch EIN Schließen-Knopf (unten, knopf-haupt);
    oberer "× Fenster schließen"-Knopf auf allen Seiten entfernt (Escape und
    Klick-daneben funktionieren weiterhin).
@@ -110,21 +110,22 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     Bilder im Repo: **wimpel-gerade.png** (661x224, nur Mittelteil, VERWORFEN
     – Fehlversuch ohne 3D-Optik) und **wimpel-3d.png** (1048x301, AKTIV:
     Zackenspitzen entfernt, Faltung/3D-Optik bleibt, gerade Enden).
-    Desktop (FINAL, auf Wunsch): WAAGRECHT mittig ueber der Kachel,
-    top -8% / left 50% / translateX(-50%) / width 80% – liegt auf der
-    oberen Kante auf, Enden haengen herab. Via Probe-Rendering (PIL-Mock,
-    3 Varianten) gewaehlt. (Vorangegangene schraege Varianten -45deg/-35deg
-    wurden von der Nutzerin wieder verworfen.)
+    Desktop: WAAGRECHT mittig, IN der Kachel oberhalb der Ueberschrift
+    (top 7% / left 50% / translateX(-50%) / width 80%). Entwicklung:
+    schraeg (-45/-35deg) verworfen -> waagrecht auf Kachelkante (top -8%)
+    -> auf Wunsch "ein Stueck weiter runter, ueber der Schrift".
+    (Vorangegangene schraege Varianten wurden von der Nutzerin verworfen.)
     MOBIL: Grafik ausgeblendet, stattdessen CSS-Text-Band .weg-flagge-text
     (Rosa #ef9db2, Schrift Hellblau #e9f5fb, GERADE Enden, kein Halbrund),
-    liegt knapp unter der Kacheloberkante (top -0.3rem, width 100% = exakt
+    liegt unterhalb der Kacheloberkante im Kachelinneren (top 0.6rem,
+    width 100% = exakt
     kachelbreit, KEIN seitlicher Überstand, KEIN white-space:nowrap –
     Ursache des linken Abschneidens war vermutlich Schrift-Zoom des Handys:
     nowrap-Text wuchs ueber den Bildrand; jetzt darf der Text umbrechen),
     rotate -3.5deg = links unten/rechts oben, .weg mobil overflow: visible. Nutzerin hat den neuen Zustand noch NICHT
     gesehen – Feinjustierung (Position/Größe) wahrscheinlich nötig.
     3D-S-Kurve und zackige/halbrunde Enden sind verworfen.
-11. **Cache-Buster aktuell: v22** in allen 9 HTML-Seiten.
+11. **Cache-Buster aktuell: v23** in allen 9 HTML-Seiten.
 12. **TODO-CHECKLISTE.md** wurde auf den neuen Stand umgeschrieben (Formular raus,
     Domain-Block ergänzt, Unterseiten nur direkt per URL testbar).
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →
