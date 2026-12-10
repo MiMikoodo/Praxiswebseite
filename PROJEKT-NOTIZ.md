@@ -117,13 +117,14 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     wurden von der Nutzerin wieder verworfen.)
     MOBIL: Grafik ausgeblendet, stattdessen CSS-Text-Band .weg-flagge-text
     (Rosa #ef9db2, Schrift Hellblau #e9f5fb, GERADE Enden, kein Halbrund),
-    liegt auf der Kacheloberkante (top -0.85rem, min-width 100%, KEIN
-    seitlicher Überstand mehr – war trotz max-width am linken Bildrand
-    abgeschnitten), rotate -3.5deg = links unten/rechts oben (von -2.5deg
-    auf Wunsch etwas mehr Schraegung), .weg mobil overflow: visible. Nutzerin hat den neuen Zustand noch NICHT
+    liegt knapp unter der Kacheloberkante (top -0.3rem, width 100% = exakt
+    kachelbreit, KEIN seitlicher Überstand, KEIN white-space:nowrap –
+    Ursache des linken Abschneidens war vermutlich Schrift-Zoom des Handys:
+    nowrap-Text wuchs ueber den Bildrand; jetzt darf der Text umbrechen),
+    rotate -3.5deg = links unten/rechts oben, .weg mobil overflow: visible. Nutzerin hat den neuen Zustand noch NICHT
     gesehen – Feinjustierung (Position/Größe) wahrscheinlich nötig.
     3D-S-Kurve und zackige/halbrunde Enden sind verworfen.
-11. **Cache-Buster aktuell: v21** in allen 9 HTML-Seiten.
+11. **Cache-Buster aktuell: v22** in allen 9 HTML-Seiten.
 12. **TODO-CHECKLISTE.md** wurde auf den neuen Stand umgeschrieben (Formular raus,
     Domain-Block ergänzt, Unterseiten nur direkt per URL testbar).
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →
