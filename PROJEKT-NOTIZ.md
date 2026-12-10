@@ -69,7 +69,28 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
    Freigabe der Nutzerin (schmale Eingangstür, ca. 10 cm Schwelle).
 3. **Beim Start:** noindex auf allen Seiten entfernen, ggf. Search Console + Domain.
 4. Praxisbilder (Raum/Praxis) will die Nutzerin später evtl. ergänzen.
-5. Gemeinsame Aufgabenliste: **TODO-CHECKLISTE.md** (im Repo) – dort aktuellen Stand pflegen.
+5. **Formspree:** Empfänger-Adresse im Formspree-Konto prüfen (soll
+   mail@tiefenpsychologie-erlangen.de sein); Formular-Code xbgoveva ist eingebaut.
+6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →
+   mimikoodo.github.io) + GitHub Pages Custom domain + Enforce HTTPS – Anleitung
+   an Nutzerin noch ausstehend.
+7. **Erreichbarkeitshinweis** (Telefon nicht durchgehend): Aufklapper in der
+   Anrufen-Karte wurde entfernt; Nutzerin hat stattdessen die Kontakt-Einleitung
+   „Da ich die meiste Zeit in Gesprächen bin, erreichen Sie mich am besten per
+   E-Mail.“ selbst im Web-Editor ergänzt – damit abgedeckt.
+8. Gemeinsame Aufgabenliste: **TODO-CHECKLISTE.md** (im Repo) – dort aktuellen Stand pflegen.
+
+## Erledigt in letzter Sitzung (Commit 3fea8b6)
+
+- Datenschutz-Modal: „Fenster schließen“-Knopf jetzt OBEN und UNTEN (alle 8 Seiten,
+  JS verdrahtet alle .modal-zu-Buttons via querySelectorAll).
+- Besuchte Links: Buttons bleiben lesbar (a.knopf-haupt:visited = weiß,
+  knopf-zweit:visited = Akzent, nav-aktion:visited = weiß; a.weg:visited = Titelfarbe).
+- Startseite: Zwei Weg-Kacheln ohne Beschreibungstexte, nur Überschrift,
+  ganze Kachel als Link (therapie.html / supervision.html).
+- Kontakt-Karten Anrufen/Schreiben ohne „Mehr erfahren“-Aufklapper.
+- Cache-Buster auf v6. index.html: Parallel-Änderungen der Nutzerin (Vita-Texte,
+  Kontakt-Einleitung, Supervisorin-Formulierung) übernommen/merged.
 
 ## Umgang mit der Nutzerin
 
