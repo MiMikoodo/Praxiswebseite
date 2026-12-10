@@ -258,7 +258,6 @@ a.knopf-zweit:visited { color: var(--akzent); }
   justify-content: center;
   text-align: center;
   aspect-ratio: 1 / 1;
-  overflow: hidden;
   background: var(--hintergrund-karte);
   border: 1px solid var(--linie);
   border-radius: 18px;
@@ -276,18 +275,19 @@ a.weg:hover {
   transform: translateY(-2px);
 }
 
-/* Wimpel-Banner als Grafik (transparentes PNG, gerade Enden), diagonal
-   ueber die linke obere Ecke der Patienten-Kachel; Enden werden von den
-   Kachelraendern abgeschnitten (.weg hat overflow: hidden) */
+/* Wimpel-Banner als Grafik (transparentes PNG, gerade Enden), liegt frei
+   und schraeg ueber der linken oberen Ecke der Patienten-Kachel, VOR dem
+   Seitenhintergrund (kein Beschneiden mehr) */
 .weg-flagge-grafik {
   position: absolute;
-  top: 5%;
-  left: -52%;
-  width: 100%;
+  top: -1%;
+  left: -28%;
+  width: 72%;
   height: auto;
   margin: 0;
   border-radius: 0;
-  transform: rotate(-45deg);
+  transform: rotate(-35deg);
+  z-index: 1;
 }
 
 /* Mobiles Text-Band (nur auf kleinen Bildschirmen sichtbar) */
