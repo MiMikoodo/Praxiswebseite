@@ -275,24 +275,23 @@ a.weg:hover {
   transform: translateY(-2px);
 }
 
-/* Hinweis-Banner auf Kacheln (z. B. freie Therapieplaetze) - Band im Clip-Art-Stil
-   mit eingekerbten Enden, leicht schraeg, innen unter der Ueberschrift */
+/* Hinweis-Banner auf Kacheln (z. B. freie Therapieplaetze) - geschwungenes Band
+   als SVG-Verlauf: skaliert mit dem Text, umbrechbar, kein Abschneiden */
 .weg-flagge {
   display: inline-block;
-  margin-top: 1rem;
-  background: var(--akzent);
-  color: #fff;
-  font-size: 0.8rem;
+  margin-top: 1.1rem;
+  background: url('data:image/svg+xml;utf8,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%20300%2060"%20preserveAspectRatio="none"><path%20d="M0,22%20C75,8%20225,8%20300,22%20L300,48%20C225,34%2075,34%200,48%20Z"%20fill="%23ef9db2"/></svg>') center / 100% 100% no-repeat;
+  color: #e9f5fb;
+  font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.02em;
-  line-height: 1.35;
+  line-height: 1.3;
   text-align: center;
-  padding: 0.5rem 1.4rem;
-  max-width: 92%;
+  padding: 1rem 2.6rem 1.15rem;
+  max-width: 94%;
   white-space: normal;
   overflow-wrap: break-word;
-  clip-path: polygon(0 0, 100% 0, calc(100% - 0.6rem) 50%, 100% 100%, 0 100%, 0.6rem 50%);
-  transform: rotate(-2deg);
+  transform: rotate(-1.5deg);
 }
 
 .weg-ikone {
@@ -672,7 +671,7 @@ p.platzhalter {
 
 .weg-ikone { font-size: 1.4rem; margin-bottom: 0.6rem; }
   .weg h3 { font-size: 1.05rem; line-height: 1.35; overflow-wrap: break-word; }
-  .weg-flagge { font-size: 0.66rem; padding: 0.35rem 0.8rem; margin-top: 0.7rem; }
+  .weg-flagge { font-size: 0.72rem; padding: 0.75rem 1.7rem 0.85rem; margin-top: 0.8rem; }
   .einwilligung { font-size: 0.85rem; }
   .einwilligung-details {
     display: block;
