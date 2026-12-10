@@ -110,10 +110,11 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     Bilder im Repo: **wimpel-gerade.png** (661x224, nur Mittelteil, VERWORFEN
     – Fehlversuch ohne 3D-Optik) und **wimpel-3d.png** (1048x301, AKTIV:
     Zackenspitzen entfernt, Faltung/3D-Optik bleibt, gerade Enden).
-    Desktop: absolute position, rotate(-35deg), top -1% / left -17% /
-    width 66% – liegt FREI vor dem Seitenhintergrund (.weg KEIN
-    overflow:hidden). Position per Probe-Rendering (PIL-Mock) gewaehlt:
-    Bandmitte 55/30 von der Kachelecke = ausgewogenste von 3 Varianten.
+    Desktop (FINAL, auf Wunsch): WAAGRECHT mittig ueber der Kachel,
+    top -8% / left 50% / translateX(-50%) / width 80% – liegt auf der
+    oberen Kante auf, Enden haengen herab. Via Probe-Rendering (PIL-Mock,
+    3 Varianten) gewaehlt. (Vorangegangene schraege Varianten -45deg/-35deg
+    wurden von der Nutzerin wieder verworfen.)
     MOBIL: Grafik ausgeblendet, stattdessen CSS-Text-Band .weg-flagge-text
     (Rosa #ef9db2, Schrift Hellblau #e9f5fb, GERADE Enden, kein Halbrund),
     liegt auf der Kacheloberkante (top -0.85rem, min-width 100%, KEIN
@@ -122,7 +123,7 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     auf Wunsch etwas mehr Schraegung), .weg mobil overflow: visible. Nutzerin hat den neuen Zustand noch NICHT
     gesehen – Feinjustierung (Position/Größe) wahrscheinlich nötig.
     3D-S-Kurve und zackige/halbrunde Enden sind verworfen.
-11. **Cache-Buster aktuell: v20** in allen 9 HTML-Seiten.
+11. **Cache-Buster aktuell: v21** in allen 9 HTML-Seiten.
 12. **TODO-CHECKLISTE.md** wurde auf den neuen Stand umgeschrieben (Formular raus,
     Domain-Block ergänzt, Unterseiten nur direkt per URL testbar).
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →
