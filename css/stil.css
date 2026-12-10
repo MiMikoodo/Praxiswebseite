@@ -663,9 +663,9 @@ p.platzhalter {
     top: -0.85rem;
     left: 50%;
     width: max-content;
-    min-width: calc(100% + 0.4rem);
-    max-width: calc(100vw - 1.2rem);
-    transform: translateX(-50%) rotate(-2.5deg);
+    min-width: 100%;
+    max-width: calc(100vw - 2rem);
+    transform: translateX(-50%) rotate(-3.5deg);
     background: #ef9db2;
     color: #e9f5fb;
     font-size: 0.8rem;
