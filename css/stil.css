@@ -47,6 +47,12 @@ h3 { font-size: 1.15rem; }
 a { color: var(--akzent); }
 a:visited { color: #4b3550; }
 
+/* Besuchte Link-Farbe darf Buttons nicht unlesbar machen */
+a.knopf-haupt:visited { color: #fff; }
+a.knopf-zweit:visited { color: var(--akzent); }
+.hero .schaltflaechen .knopf-zweit:visited { color: #f4f2ec; }
+.nav-aktion:visited { color: #fff !important; }
+
 /* ---------- NAVIGATION ---------- */
 .kopfzeile {
   position: sticky;
@@ -95,7 +101,7 @@ a:visited { color: #4b3550; }
   padding: 6rem 5vw;
   background:
     linear-gradient(rgba(38, 44, 41, 0.28), rgba(38, 44, 41, 0.46)),
-    url("../bilder/hero.jpg") center 78% / cover no-repeat,
+    url("../bilder/hero.jpg") center / cover no-repeat,
     var(--akzent-dunkel);
   color: #f4f2ec;
 }
@@ -242,10 +248,27 @@ a:visited { color: #4b3550; }
 .wege > * { min-width: 0; }
 
 .weg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 180px;
   background: var(--hintergrund-karte);
   border: 1px solid var(--linie);
   border-radius: 18px;
   padding: 2.2rem 2rem;
+  text-decoration: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease;
+}
+
+a.weg,
+a.weg:visited { color: var(--titel); }
+
+a.weg:hover {
+  border-color: var(--akzent);
+  box-shadow: 0 8px 22px rgba(60, 45, 60, 0.14);
+  transform: translateY(-2px);
 }
 
 .weg-ikone {
@@ -256,28 +279,6 @@ a:visited { color: #4b3550; }
 }
 
 .weg h3 { font-size: 1.4rem; margin-bottom: 0.6rem; }
-.weg p { color: var(--text-zart); }
-
-.weg-mehr {
-  display: inline-block;
-  margin-top: 1.1rem;
-  font-weight: 600;
-  font-size: 1.02rem;
-  text-decoration: none;
-}
-.weg-mehr:hover { text-decoration: underline; }
-
-.weg-links {
-  list-style: none;
-  padding: 0;
-  margin: 1.2rem 0 0;
-}
-.weg-links li { margin-bottom: 0.55rem; }
-.weg-links a {
-  text-decoration: none;
-  font-weight: 600;
-}
-.weg-links a:hover { text-decoration: underline; }
 
 /* ---------- ANGEBOT / AUFKLAPPBAR ---------- */
 .angebots-block {
@@ -613,14 +614,21 @@ p.platzhalter {
   font-size: 0.92rem;
 }
 
+.modal-fuss-ende {
+  text-align: center;
+  padding-top: 0;
+  border-top: none;
+  margin-top: 0.4rem;
+  margin-bottom: 0;
+}
+
 /* ---------- KLEINE BILDSCHIRME ---------- */
 @media (max-width: 820px) {
-  .hero { min-height: 64vh; padding: 4rem 5vw; background-position: 75% 90%; }
+  .hero { min-height: 56vh; padding: 4rem 5vw; }
   .bereich-ueber-mich { grid-template-columns: 1fr; }
   .ueber-mich-bild { max-width: 380px; }
-  .kopfzeile { justify-content: center; padding: 0.7rem 4vw; gap: 0.5rem; }
-  .nav { justify-content: center; gap: 0.9rem 1rem; }
-  .nav a { font-size: 0.92rem; }
+  .kopfzeile { justify-content: center; }
+  .nav { justify-content: center; }
   .modal { padding: 0.8rem; }
   .modal-box { padding: 1.1rem 1.2rem 1.6rem; }
 }

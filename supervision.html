@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Supervision, Lehrtherapie &amp; Lehrtätigkeit – Privatpraxis Woweruhn, Erlangen</title>
   <meta name="description" content="Supervision und Lehrtherapie für Kolleginnen und Kollegen sowie Lehrtätigkeit zu tiefenpsychologischen Themen – Privatpraxis Woweruhn, Erlangen.">
-  <link rel="stylesheet" href="css/stil.css?v=10">
+  <link rel="stylesheet" href="css/stil.css?v=6">
 </head>
 <body>
 
@@ -127,6 +127,7 @@
       </div>
       <div class="modal-body">Wird geladen …</div>
       <p class="modal-fuss"><a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung als eigene Seite öffnen →</a></p>
+      <p class="modal-fuss modal-fuss-ende"><button type="button" class="knopf knopf-haupt modal-zu">Fenster schließen</button></p>
     </div>
   </div>
 
@@ -161,7 +162,9 @@
       Array.prototype.forEach.call(document.querySelectorAll('[data-ds-modal]'), function (l) {
         l.addEventListener('click', oeffnen);
       });
-      modal.querySelector('.modal-zu').addEventListener('click', schliessen);
+      Array.prototype.forEach.call(modal.querySelectorAll('.modal-zu'), function (b) {
+        b.addEventListener('click', schliessen);
+      });
       modal.addEventListener('click', function (e) { if (e.target === modal) { schliessen(); } });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { schliessen(); } });
     })();
