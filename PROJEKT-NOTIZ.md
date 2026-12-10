@@ -69,10 +69,22 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
    Freigabe der Nutzerin (schmale Eingangstür, ca. 10 cm Schwelle).
 3. **Beim Start:** noindex auf allen Seiten entfernen, ggf. Search Console + Domain.
 4. Praxisbilder (Raum/Praxis) will die Nutzerin später evtl. ergänzen.
-5. **Kontaktformular wurde auf Wunsch der Nutzerin ENTFERNT** (Stand: letzte
-   Sitzung, Commit nach e28c8d3): Kontakt läuft nur noch über Telefon/E-Mail-Karten.
-   Formspree wird nicht mehr genutzt; das CSS für Formulare (.kontakt-formular,
-   .einwilligung) bleibt ungenutzt in stil.css, falls das Formular später zurückkommt.
+5. **Kontaktformular vollständig entfernt** (Startseite UND Datenschutzerklärung,
+   Formspree-Absatz gelöscht, Nummerierung angepasst): Kontakt läuft nur noch über
+   Telefon/E-Mail-Karten. CSS für Formulare bleibt ungenutzt in stil.css, falls es
+   später zurückkommt.
+6. **"Im Aufbau"-Zustand:** Alle von der Startseite wegführenden Inhalts-Links
+   (2 Weg-Kacheln + Nav-Links Therapie/Diagnostik/Supervision/Balintgruppen) zeigen
+   auf **im-aufbau.html** (mit Hero-Bild). Die fertigen Unterseiten (therapie.html,
+   diagnostik.html, supervision.html, balintgruppen.html, kostenerstattung.html)
+   bleiben im Repo UND online erreichbar (direkte URL), nur verlinkt sind sie nicht.
+   Zum Freischalten später: Links in index.html zurück auf die Unterseiten setzen.
+7. **Startseite aktuell:** Hero nur noch "Kontakt aufnehmen"-Button ("Mein Angebot"
+   entfernt), Hero-Textblock leicht nach oben verschoben (top: -1.6rem),
+   Patienten-Kachel mit Baendchen "Freie Therapieplätze in der Gruppe" (.weg-flagge).
+8. **Datenschutz-Modal:** nur noch EIN Schließen-Knopf (unten, knopf-haupt);
+   oberer "× Fenster schließen"-Knopf auf allen Seiten entfernt (Escape und
+   Klick-daneben funktionieren weiterhin).
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →
    mimikoodo.github.io) + GitHub Pages Custom domain + Enforce HTTPS – Anleitung
    an Nutzerin noch ausstehend.
