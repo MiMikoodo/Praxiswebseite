@@ -104,8 +104,9 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     obere Kachel-Ecke. Umsetzung: aus ihrer Grafik wimpel.png wurde per PIL ein
     rechteckiger Mittelteil ohne Spitzen/Kerbe geschnitten ->
     **bilder/wimpel-gerade.png** (661x224, ~8 KB). Desktop: absolute position,
-    rotate(-45deg), top 5% / left -52% / width 100% – Enden laufen über die
-    Kachelränder und werden dort abgeschnitten (.weg hat overflow: hidden).
+    rotate(-35deg), top -1% / left -28% / width 72% – liegt FREI vor dem
+    Seitenhintergrund (.weg hat KEIN overflow:hidden mehr, Nutzerin wollte
+    kein Beschneiden), kleiner und flacher gekippt als die 45deg-Version.
     MOBIL: Grafik ausgeblendet, stattdessen CSS-Text-Band .weg-flagge-text
     (Rosa #ef9db2, Schrift Hellblau #e9f5fb, GERADE Enden, kein Halbrund),
     ragt über die Kachel hinaus (top -0.85rem, min-width 100%+1.4rem,
@@ -114,7 +115,7 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     und war abgeschnitten; Überstand-Version noch nicht von ihr geprüft. Nutzerin hat den neuen Zustand noch NICHT
     gesehen – Feinjustierung (Position/Größe) wahrscheinlich nötig.
     3D-S-Kurve und zackige/halbrunde Enden sind verworfen.
-11. **Cache-Buster aktuell: v15** in allen 9 HTML-Seiten.
+11. **Cache-Buster aktuell: v17** in allen 9 HTML-Seiten.
 12. **TODO-CHECKLISTE.md** wurde auf den neuen Stand umgeschrieben (Formular raus,
     Domain-Block ergänzt, Unterseiten nur direkt per URL testbar).
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →
