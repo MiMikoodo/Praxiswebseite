@@ -92,6 +92,11 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
 2. **Barrierefreiheit:** Hinweis formuliert, aber gelb markiert – wartet auf finale
    Freigabe der Nutzerin (schmale Eingangstür, ca. 10 cm Schwelle).
 3. **Beim Start:** noindex auf allen Seiten entfernen, ggf. Search Console + Domain.
+   **NUTZERIN BITTET UM AKTIVE ERINNERUNG** (Stand letzte Sitzung): Search Console
+   und Bing angelegt, Sitemap (sitemap.xml) + robots.txt live und bei Google
+   eingereicht; offen ist nur das noindex-Entfernen (offizieller Start) + danach
+   "Indexierung beantragen" für die wichtigen Seiten. Bei jeder Sitzung ansprechen:
+   "Sind Sie bereit, dass die Website gefunden wird? Dann entferne ich noindex."
 4. Praxisbilder (Raum/Praxis) will die Nutzerin später evtl. ergänzen.
 5. **Kontaktformular vollständig entfernt** (Startseite UND Datenschutzerklärung,
    Formspree-Absatz gelöscht, Nummerierung angepasst): Kontakt läuft nur noch über
