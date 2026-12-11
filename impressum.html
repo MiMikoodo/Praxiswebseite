@@ -5,7 +5,7 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Impressum – Psychotherapeutische Privatpraxis Woweruhn</title>
-  <link rel="stylesheet" href="css/stil.css?v=29">
+  <link rel="stylesheet" href="css/stil.css?v=30">
   <style>
     .inhalt-seite { max-width: 760px; margin: 0 auto; padding: 4rem 5vw; }
     .inhalt-seite h1 { margin-bottom: 1.5rem; }
@@ -101,8 +101,7 @@
               var doc = new DOMParser().parseFromString(t, 'text/html');
               var haupt = doc.querySelector('main.inhalt-seite');
               if (haupt) {
-                var zurueck = haupt.querySelector('.zurueck');
-                if (zurueck) { zurueck.remove(); }
+                Array.prototype.forEach.call(haupt.querySelectorAll('.zurueck'), function (z) { z.remove(); });
                 inhalt.innerHTML = haupt.innerHTML;
               } else {
                 inhalt.innerHTML = '<p>Bitte \u00f6ffnen Sie die <a href="datenschutz.html" target="_blank">Datenschutzerkl\u00e4rung</a>.</p>';

@@ -105,8 +105,10 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
    Klick-daneben funktionieren weiterhin).
 9. **Datenschutz-SEITE (datenschutz.html):** "× Fenster schließen"-Button
    (window.close) entfernt; stattdessen "← Zurück zur Startseite" OBEN und UNTEN.
-   Im Modal blendet der Zurück-Link automatisch aus (Klasse .zurueck wird beim
-   Injizieren entfernt).
+   Im Modal werden ALLE Zurück-Links automatisch ausgeblendet (Fehler behoben:
+   es wurde nur der erste entfernt, der untere blieb sichtbar – im Modal
+   erschienen dadurch "Fenster schließen" UND "← Zurück zur Startseite";
+   jetzt entfernt der Injektions-Code alle .zurueck-Elemente).
 10. **Wimpelband FINAL (Stand letzte Sitzung): AKTUELLER STAND ÜBERSTEIGT
     DIESE BESCHREIBUNG:** Auf Nutzerin-Wunsch zeigt jetzt AUCH DER DESKTOP
     dasselbe gerades Text-Band wie mobil (Klasse `.weg-flagge-text`, Rosa
@@ -146,7 +148,7 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     vorher Hellblau #e9f5fb). Nutzerin hat den neuen Zustand noch NICHT
     gesehen – Feinjustierung (Position/Größe) wahrscheinlich nötig.
     3D-S-Kurve und zackige/halbrunde Enden sind verworfen.
-11. **Cache-Buster aktuell: v29** in allen 9 HTML-Seiten.
+11. **Cache-Buster aktuell: v30** in allen 9 HTML-Seiten.
 12. **TODO-CHECKLISTE.md** wurde auf den neuen Stand umgeschrieben (Formular raus,
     Domain-Block ergänzt, Unterseiten nur direkt per URL testbar).
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →

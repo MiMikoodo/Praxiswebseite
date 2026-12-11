@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Im Aufbau – Privatpraxis Woweruhn, Erlangen</title>
   <meta name="description" content="Dieser Bereich der Website befindet sich gerade im Aufbau.">
-  <link rel="stylesheet" href="css/stil.css?v=29">
+  <link rel="stylesheet" href="css/stil.css?v=30">
 </head>
 <body>
 
@@ -104,8 +104,7 @@
               var doc = new DOMParser().parseFromString(t, 'text/html');
               var haupt = doc.querySelector('main.inhalt-seite');
               if (haupt) {
-                var zurueck = haupt.querySelector('.zurueck');
-                if (zurueck) { zurueck.remove(); }
+                Array.prototype.forEach.call(haupt.querySelectorAll('.zurueck'), function (z) { z.remove(); });
                 inhalt.innerHTML = haupt.innerHTML;
               } else {
                 inhalt.innerHTML = '<p>Bitte \u00f6ffnen Sie die <a href="datenschutz.html" target="_blank">Datenschutzerkl\u00e4rung</a>.</p>';
