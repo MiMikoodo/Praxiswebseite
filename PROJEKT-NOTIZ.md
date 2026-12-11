@@ -39,6 +39,14 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
 - Nach jeder CSS-Änderung: **Cache-Buster erhöhen** (`css/stil.css?v=N` in allen
   HTML-Dateien um 1 hochzählen), sonst sieht die Nutzerin alte Designs.
 - Nutzerin kann nur via Weboberfläche: bearbeiten lassen = Dateien hier ändern + pushen.
+- **Branch-Workflow (seit Domain-Start vereinbart):** Größere Umbauten laufen auf
+  einem eigenen Branch (Arbeitskopie), NICHT direkt auf main – die live Website
+  bleibt unberührt, bis die Änderungen über Pull Request/merge auf main kommen.
+  Kleinigkeiten (Tippfehler etc.) dürfen weiter direkt auf main. Aktuell offen:
+  **Bearbeitung der Therapie-Seite auf Branch `vibe/therapie-5076a4`** (Nutzerin-Wunsch;
+  Sitzung ggf. über mehrere Termine, Seite soll dabei rein bleiben). Bei Fortsetzung:
+  zuerst `git pull` auf dem Branch (der Nutzerin kann via Weboberfläche auch dort
+  etwas geändert haben), weiterarbeiten, am Ende merge auf main (nach Nutzerin-Freigabe).
 
 ## Gestaltung (fest vereinbart)
 
