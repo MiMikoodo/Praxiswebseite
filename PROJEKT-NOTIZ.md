@@ -44,7 +44,13 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
   bleibt unberührt, bis die Änderungen über Pull Request/merge auf main kommen.
   Kleinigkeiten (Tippfehler etc.) dürfen weiter direkt auf main. Aktuell offen:
   **Bearbeitung der Therapie-Seite auf Branch `vibe/therapie-5076a4`** (Nutzerin-Wunsch;
-  Sitzung ggf. über mehrere Termine, Seite soll dabei rein bleiben). Bei Fortsetzung:
+  Sitzung ggf. über mehrere Termine, Seite soll dabei rein bleiben). STAND DORT (Stand
+  letzte Sitzung): Nutzerin hat selbst Text-Feinschliff an therapie.html gemacht
+  (Formulierungen "Warum in der Gruppe?", Einzelkontakte/Kosten-FAQ etc. – NICHT
+  rückgängig machen) und neues Foto bilder/gruppenraum.png (1536x1024 PNG) hochgeladen;
+  daraus wurde bilder/gruppenraum-web.jpg (1400px, 162 KB) erzeugt und auf der
+  Therapie-Seite das alte gruppe-web.jpg ersetzt. Vorschau für die Nutzerin über
+  htmlpreview.github.io (GitHub zeigt für HTML keinen Preview-Button). Bei Fortsetzung:
   zuerst `git pull` auf dem Branch (der Nutzerin kann via Weboberfläche auch dort
   etwas geändert haben), weiterarbeiten, am Ende merge auf main (nach Nutzerin-Freigabe).
 
