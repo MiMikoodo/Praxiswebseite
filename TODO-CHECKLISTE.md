@@ -42,7 +42,7 @@ trotzdem direkt erreichbar, zum Testen einfach die Adresse eintippen, z. B.:
 
 - [ ] **Impressum, 3 gelbe Stellen:** Landespsychotherapeutenkammer (Anschrift), Link zur Berufsordnung, Aufsichtsbehörde → bei der Kammer anfragen und mir die Angaben schicken
 - [ ] Datenschutzerklärung komplett selbst lesen – stimmt jede Ziffer? (Kontakt läuft jetzt nur über Telefon/E-Mail; Formspree-Absatz wurde entfernt; Stand „Dezember 2026“)
-- [ ] **Barrierefreiheit:** Gelb markierten Hinweis (schmale Tür, ca. 10 cm Schwelle) endgültig formulieren → mir den finalen Text schicken
+- [x] **Barrierefreiheit:** ERLEDIGT am 11.12.2026 – finaler Text von der Nutzerin gegeben, steht jetzt im Aufklapper „Anfahrt & Parken" („Bitte beachten Sie: Der Zugang zur Praxis ist nicht vollständig barrierefrei (Erdgeschoss, Absatzstufe, schmale Eingangstür)!")
 - [ ] Impressum prüfen: Name, Anschrift, Telefon, E-Mail vollständig und richtig?
 
 ## Block 5 – Handy & Bedienung
@@ -58,7 +58,7 @@ trotzdem direkt erreichbar, zum Testen einfach die Adresse eintippen, z. B.:
 - [x] „Jetzt startklar" → **OFFIZIELLER START am 11.12.2026:** noindex von 8 Seiten entfernt (im-aufbau.html behält es bewusst); Therapie-Seite in Navigation + Kachel freigeschaltet
 - [x] Google Search Console eingerichtet + Bing (Import), sitemap.xml + robots.txt live
 - [ ] **Noch offen:** Search Console → URL-Prüfung → „Indexierung beantragen" für Startseite und Therapie-Seite (Nutzerin, 2 Minuten); Sitemap-Status in einigen Tagen auf „Erfolgreich" prüfen; optional: Google-Unternehmensprofil (Maps/lokale Suche)
-- [ ] Letzter Check: Platzhalter-Hinweis Barrierefreiheit (Anfahrt-Kachel) final freigeben oder entfernen
+- [x] Letzter Check: Platzhalter-Hinweis Barrierefreiheit (Anfahrt-Kachel) → durch finalen Text ersetzt (11.12.2026)
 
 ---
 

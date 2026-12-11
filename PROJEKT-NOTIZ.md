@@ -93,8 +93,11 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
    PTK Bayern selbst eingetragen (gesetzliche Berufsaufsicht nach HKaG, lt.
    Kammer-Seite „Beschwerden und Berufsaufsicht“). → Nutzerin soll das
    noch kurz bei der Kammer bestätigen lassen (E-Mail genügt).
-2. **Barrierefreiheit:** Hinweis formuliert, aber gelb markiert – wartet auf finale
-   Freigabe der Nutzerin (schmale Eingangstür, ca. 10 cm Schwelle).
+2. **Barrierefreiheit:** ERLEDIGT am 11.12.2026 – Nutzerin hat finalen Wortlaut
+   gegeben; im Aufklapper "Anfahrt & Parken" (index.html) steht jetzt:
+   "Bitte beachten Sie: Der Zugang zur Praxis ist nicht vollständig barrierefrei
+   (Erdgeschoss, Absatzstufe, schmale Eingangstür)!" (Klasse kontakt-zusatz,
+   das gelbe Platzhalter-Warnfeld ist entfernt).
 3. **Beim Start:** ERLEDIGT am 11.12.2026 (siehe "OFFIZIELLER START" oben):
    noindex von 8 Seiten entfernt, im-aufbau.html behält es.
    Search Console + Bing sind eingerichtet, Sitemap eingereicht.
