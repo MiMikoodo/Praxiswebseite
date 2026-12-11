@@ -53,11 +53,12 @@ trotzdem direkt erreichbar, zum Testen einfach die Adresse eintippen, z. B.:
 
 ## Block 6 – Domain & offizieller Start
 
-- [ ] **Domain verbinden:** IONOS-DNS-Einträge setzen (Anleitung habe ich Ihnen geschickt: A-Records 185.199.108–111.153, CNAME www → mimikoodo.github.io), dann in GitHub Settings → Pages → Custom domain eintragen, danach Enforce HTTPS
-- [ ] **Test:** Einige Stunden nach der Umstellung `tiefenpsychologie-erlangen.de` im Browser aufrufen
-- [ ] Mir Bescheid geben: „Jetzt startklar“ → ich entferne die `noindex`-Zeile auf allen Seiten (danach darf Google die Seite finden) und schalte die Inhaltsseiten in der Navigation frei
-- [ ] Google Search Console einrichten (kostenlos; ich leite Sie an)
-- [ ] Letzter Check: Links, Rechtschreibung, Impressum-Angaben
+- [x] **Domain verbinden:** IONOS-DNS (A-Records 185.199.108–111.153, CNAME www → mimikoodo.github.io), GitHub Settings → Pages → Custom domain, Enforce HTTPS (Zertifikat: Häkchen erscheint automatisch nach Ausstellung)
+- [x] **Test:** Domain im Browser erreichbar (tiefenpsychologie-erlangen.de)
+- [x] „Jetzt startklar" → **OFFIZIELLER START am 11.12.2026:** noindex von 8 Seiten entfernt (im-aufbau.html behält es bewusst); Therapie-Seite in Navigation + Kachel freigeschaltet
+- [x] Google Search Console eingerichtet + Bing (Import), sitemap.xml + robots.txt live
+- [ ] **Noch offen:** Search Console → URL-Prüfung → „Indexierung beantragen" für Startseite und Therapie-Seite (Nutzerin, 2 Minuten); Sitemap-Status in einigen Tagen auf „Erfolgreich" prüfen; optional: Google-Unternehmensprofil (Maps/lokale Suche)
+- [ ] Letzter Check: Platzhalter-Hinweis Barrierefreiheit (Anfahrt-Kachel) final freigeben oder entfernen
 
 ---
 

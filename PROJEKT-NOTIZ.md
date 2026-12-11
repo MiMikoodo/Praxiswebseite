@@ -21,9 +21,13 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
   (185.199.108-111.153) und CNAME www → mimikoodo.github.io ein, dann in GitHub
   Settings → Pages → Custom domain `tiefenpsychologie-erlangen.de` hinterlegen
   (GitHub erstellt die CNAME-Datei selbst), danach Enforce HTTPS.
-- Die Website ist in der **Bauphase**: Alle Seiten tragen `<meta name="robots"
-  content="noindex, nofollow">`, damit Google sie (noch) nicht findet.
-  Beim offiziellen Start auf ALLEN Seiten entfernen!
+- **OFFIZIELLER START am 11.12.2026 (Nutzerin: „jetzt starten"):** noindex wurde von
+  8 Seiten entfernt (index, therapie, diagnostik, supervision, balintgruppen,
+  kostenerstattung, impressum, datenschutz). **im-aufbau.html BEHALT noindex**
+  (Platzhalter soll nicht in Google landen; Nav-Links Diagnostik/Supervision/
+  Balintgruppen + Kachel "Berufliche Zusammenarbeit" zeigen noch dorthin – wenn
+  diese Seiten fertig sind: freischalten wie bei therapie.html und dann prüfen,
+  ob im-aufbau.html noch gebraucht wird).
 
 ## Technik-Regeln (in dieser Umgebung erarbeitet – beachten!)
 
@@ -91,12 +95,12 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
    noch kurz bei der Kammer bestätigen lassen (E-Mail genügt).
 2. **Barrierefreiheit:** Hinweis formuliert, aber gelb markiert – wartet auf finale
    Freigabe der Nutzerin (schmale Eingangstür, ca. 10 cm Schwelle).
-3. **Beim Start:** noindex auf allen Seiten entfernen, ggf. Search Console + Domain.
-   **NUTZERIN BITTET UM AKTIVE ERINNERUNG** (Stand letzte Sitzung): Search Console
-   und Bing angelegt, Sitemap (sitemap.xml) + robots.txt live und bei Google
-   eingereicht; offen ist nur das noindex-Entfernen (offizieller Start) + danach
-   "Indexierung beantragen" für die wichtigen Seiten. Bei jeder Sitzung ansprechen:
-   "Sind Sie bereit, dass die Website gefunden wird? Dann entferne ich noindex."
+3. **Beim Start:** ERLEDIGT am 11.12.2026 (siehe "OFFIZIELLER START" oben):
+   noindex von 8 Seiten entfernt, im-aufbau.html behält es.
+   Search Console + Bing sind eingerichtet, Sitemap eingereicht.
+   Nach dem Start: Nutzerin setzt in der Search Console "Indexierung beantragen"
+   für die wichtigen Seiten (index, therapie) – Anleitung wurde gegeben.
+   Später prüfen: Sitemap-Status auf "Erfolgreich", Bing-Sitemap, Enforce HTTPS.
 4. Praxisbilder (Raum/Praxis) will die Nutzerin später evtl. ergänzen.
 5. **Kontaktformular vollständig entfernt** (Startseite UND Datenschutzerklärung,
    Formspree-Absatz gelöscht, Nummerierung angepasst): Kontakt läuft nur noch über
