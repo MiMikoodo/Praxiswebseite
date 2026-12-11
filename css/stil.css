@@ -285,14 +285,15 @@ a.weg:hover {
 /* Banner "Freie Plätze in der Therapiegruppe": gerades Text-Band mit
    GERADEN Enden (keine Halbrund-Ecken), leicht schraeg (links unten /
    rechts oben). Desktop: etwas breiter (108% Bandbreite, Enden laufen
-   hinter die Kachelkante), groessere Schrift, ein Stueck weiter unten;
-   .weg hat overflow:hidden, damit KEINE Ecke ueber die Kachel hinausragt.
+   hinter die Kachelkante), groessere Schrift, mittig zwischen Kachel-oberkante
+   und Ueberschrift (top 16% der Kachelhoehe); .weg hat overflow:hidden,
+   damit KEINE Ecke ueber die Kachel hinausragt.
    Mobil: kompaktere Werte (Media Query unten), dort bleibt overflow
    visible wie bisher. */
 .weg-flagge-text {
   display: block;
   position: absolute;
-  top: 1.2rem;
+  top: 16%;
   left: 50%;
   width: 108%;
   transform: translateX(-50%) rotate(-3.5deg);
