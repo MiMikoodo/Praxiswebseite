@@ -227,7 +227,8 @@ a.knopf-zweit:visited { color: var(--akzent); }
   font-size: 0.95rem;
 }
 
-/* ---------- MARMOR-HINTERGRUND (Startseite, Zwei Wege) ---------- */
+/* ---------- MARMOR-HINTERGRUND (Startseite "Zwei Wege", Kontaktbereich,
+              Umbau-Seite) ---------- */
 .bereich-marmor {
   max-width: none;
   background:
@@ -237,7 +238,12 @@ a.knopf-zweit:visited { color: var(--akzent); }
   border-top: 1px solid var(--linie);
   border-bottom: 1px solid var(--linie);
 }
-.bereich-marmor > .wege { max-width: 1000px; margin-left: auto; margin-right: auto; }
+.bereich-marmor > .wege,
+.bereich-marmor > .angebots-block,
+.bereich-marmor > .schaltflaechen { max-width: 1000px; margin-left: auto; margin-right: auto; }
+.bereich-marmor > .kontakt-karten { max-width: 1000px; margin: 1.5rem auto 3rem; }
+.bereich-marmor > h2,
+.bereich-marmor > .bereich-einleitung { margin-left: auto; margin-right: auto; }
 
 /* ---------- ZWEI WEGE (Startseite) ---------- */
 .wege {
@@ -275,24 +281,28 @@ a.weg:hover {
   transform: translateY(-2px);
 }
 
-/* Wimpel-Banner als Grafik (transparentes PNG, GERADE Enden, mit Falten =
-   3D-Banner-Optik), waagrecht mittig in der Kachel oberhalb der
-   Ueberschrift. Enden gekuerzt (wimpel-kurz.png); 66% Breite ergibt bei
-   der kurzen Grafik dieselbe Bandhoehe wie frueher 80% bei der langen. */
-.weg-flagge-grafik {
+/* Banner "Freie Plätze in der Therapiegruppe": gerades Text-Band mit
+   GERADEN Enden (keine Halbrund-Ecken), exakt kachelbreit im Kachelinneren,
+   leicht schraeg (links unten / rechts oben). GLEICHE Darstellung auf
+   Desktop und Mobil (Nutzerin-Wunsch); die Grafik wimpel-kurz.png wird
+   nicht mehr verwendet, bleibt aber unveraendert im Ordner bilder/ liegen. */
+.weg-flagge-text {
+  display: block;
   position: absolute;
-  top: 10%;
+  top: 0.6rem;
   left: 50%;
-  width: 66%;
-  height: auto;
-  margin: 0;
+  width: 100%;
+  transform: translateX(-50%) rotate(-3.5deg);
+  background: #ef9db2;
+  color: var(--akzent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-align: center;
+  padding: 0.4rem 0.6rem;
   border-radius: 0;
-  transform: translateX(-50%);
-  z-index: 1;
+  box-shadow: 0 4px 10px rgba(60, 45, 60, 0.22);
 }
-
-/* Mobiles Text-Band (nur auf kleinen Bildschirmen sichtbar) */
-.weg-flagge-text { display: none; }
 
 .weg-ikone {
   display: block;
@@ -654,26 +664,6 @@ p.platzhalter {
   .weg { padding: 1.6rem 1.2rem; overflow: visible; }
   .weg-ikone { font-size: 1.4rem; margin-bottom: 0.6rem; }
   .weg h3 { font-size: 1.05rem; line-height: 1.35; overflow-wrap: break-word; }
-  /* Mobil: diagonale Grafik ausblenden, stattdessen gut lesbares gerades
-     Text-Band mit GERADEN Enden (keine Halbrund-Ecken) */
-  .weg-flagge-grafik { display: none; }
-  .weg-flagge-text {
-    display: block;
-    position: absolute;
-    top: 0.6rem;
-    left: 50%;
-    width: 100%;
-    transform: translateX(-50%) rotate(-3.5deg);
-    background: #ef9db2;
-    color: var(--akzent);
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    text-align: center;
-    padding: 0.4rem 0.6rem;
-    border-radius: 0;
-    box-shadow: 0 4px 10px rgba(60, 45, 60, 0.22);
-  }
   .einwilligung { font-size: 0.85rem; }
   .einwilligung-details {
     display: block;
