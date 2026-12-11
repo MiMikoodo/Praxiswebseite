@@ -110,8 +110,14 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
 10. **Wimpelband FINAL (Stand letzte Sitzung): AKTUELLER STAND ÜBERSTEIGT
     DIESE BESCHREIBUNG:** Auf Nutzerin-Wunsch zeigt jetzt AUCH DER DESKTOP
     dasselbe gerades Text-Band wie mobil (Klasse `.weg-flagge-text`, Rosa
-    #ef9db2, Schrift MALVE var(--akzent), gerade Enden, rotate -3.5deg,
-    exakt kachelbreit im Kachelinneren). Die Wimpel-Grafik wird nirgends
+    #ef9db2, Schrift MALVE var(--akzent), gerade Enden, rotate -3.5deg).
+    DESKTOP-FEINJUSTIERUNG (auf Nutzerin-Wunsch): etwas breiter (width 108%,
+    Enden laufen hinter die Kachelkante), größere Schrift (0.95rem statt
+    0.8rem), mehr Polster (0.55rem 1rem), weiter unten (top 1.2rem statt
+    0.6rem). Damit keine Ecke über die Kachel hinausragt: `.weg` hat jetzt
+    overflow:hidden (Desktop); MOBIL unverändert (Media Query pinnt top
+    0.6rem / width 100% / 0.8rem / 0.4rem 0.6rem, .weg dort overflow:visible).
+    Die Wimpel-Grafik wird nirgends
     mehr verwendet: `<img class="weg-flagge-grafik">` aus index.html
     entfernt; wimpel-kurz.png / wimpel-3d.png / wimpel.png bleiben UNANGETASTET
     im Ordner bilder/ liegen. Geschichte der Entwicklung: Nutzerin wollte Spitzen weg
@@ -139,7 +145,7 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
     vorher Hellblau #e9f5fb). Nutzerin hat den neuen Zustand noch NICHT
     gesehen – Feinjustierung (Position/Größe) wahrscheinlich nötig.
     3D-S-Kurve und zackige/halbrunde Enden sind verworfen.
-11. **Cache-Buster aktuell: v27** in allen 9 HTML-Seiten.
+11. **Cache-Buster aktuell: v28** in allen 9 HTML-Seiten.
 12. **TODO-CHECKLISTE.md** wurde auf den neuen Stand umgeschrieben (Formular raus,
     Domain-Block ergänzt, Unterseiten nur direkt per URL testbar).
 6. **Domain-Setup:** IONOS-DNS (A-Records 185.199.108-111.153, CNAME www →

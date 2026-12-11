@@ -267,6 +267,7 @@ a.knopf-zweit:visited { color: var(--akzent); }
   background: var(--hintergrund-karte);
   border: 1px solid var(--linie);
   border-radius: 18px;
+  overflow: hidden;
   padding: 2.2rem 2rem;
   text-decoration: none;
   transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease;
@@ -282,24 +283,26 @@ a.weg:hover {
 }
 
 /* Banner "Freie Plätze in der Therapiegruppe": gerades Text-Band mit
-   GERADEN Enden (keine Halbrund-Ecken), exakt kachelbreit im Kachelinneren,
-   leicht schraeg (links unten / rechts oben). GLEICHE Darstellung auf
-   Desktop und Mobil (Nutzerin-Wunsch); die Grafik wimpel-kurz.png wird
-   nicht mehr verwendet, bleibt aber unveraendert im Ordner bilder/ liegen. */
+   GERADEN Enden (keine Halbrund-Ecken), leicht schraeg (links unten /
+   rechts oben). Desktop: etwas breiter (108% Bandbreite, Enden laufen
+   hinter die Kachelkante), groessere Schrift, ein Stueck weiter unten;
+   .weg hat overflow:hidden, damit KEINE Ecke ueber die Kachel hinausragt.
+   Mobil: kompaktere Werte (Media Query unten), dort bleibt overflow
+   visible wie bisher. */
 .weg-flagge-text {
   display: block;
   position: absolute;
-  top: 0.6rem;
+  top: 1.2rem;
   left: 50%;
-  width: 100%;
+  width: 108%;
   transform: translateX(-50%) rotate(-3.5deg);
   background: #ef9db2;
   color: var(--akzent);
-  font-size: 0.8rem;
+  font-size: 0.95rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   text-align: center;
-  padding: 0.4rem 0.6rem;
+  padding: 0.55rem 1rem;
   border-radius: 0;
   box-shadow: 0 4px 10px rgba(60, 45, 60, 0.22);
 }
@@ -664,6 +667,7 @@ p.platzhalter {
   .weg { padding: 1.6rem 1.2rem; overflow: visible; }
   .weg-ikone { font-size: 1.4rem; margin-bottom: 0.6rem; }
   .weg h3 { font-size: 1.05rem; line-height: 1.35; overflow-wrap: break-word; }
+  .weg-flagge-text { top: 0.6rem; width: 100%; font-size: 0.8rem; padding: 0.4rem 0.6rem; }
   .einwilligung { font-size: 0.85rem; }
   .einwilligung-details {
     display: block;
