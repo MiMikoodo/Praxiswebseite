@@ -97,12 +97,15 @@ Erklärungen auf Deutsch, Schritt für Schritt, laienverständlich.
    Formspree-Absatz gelöscht, Nummerierung angepasst): Kontakt läuft nur noch über
    Telefon/E-Mail-Karten. CSS für Formulare bleibt ungenutzt in stil.css, falls es
    später zurückkommt.
-6. **"Im Aufbau"-Zustand:** Alle von der Startseite wegführenden Inhalts-Links
-   (2 Weg-Kacheln + Nav-Links Therapie/Diagnostik/Supervision/Balintgruppen) zeigen
-   auf **im-aufbau.html** (mit Hero-Bild). Die fertigen Unterseiten (therapie.html,
+6. **"Im Aufbau"-Zustand:** Die fertigen Unterseiten (therapie.html,
    diagnostik.html, supervision.html, balintgruppen.html, kostenerstattung.html)
    bleiben im Repo UND online erreichbar (direkte URL), nur verlinkt sind sie nicht.
-   Zum Freischalten später: Links in index.html zurück auf die Unterseiten setzen.
+   TEILWEISE FREIGESCHALTET (Nutzerin-Wunsch, Stand letzte Sitzung): die
+   **Therapie-Seite ist verlinkt** – index.html Nav-Link "Therapie" UND die
+   Weg-Kachel "Patientinnen und Patienten" zeigen auf therapie.html. Alle anderen
+   Links (Diagnostik/Supervision/Balintgruppen, Kachel "Berufliche Zusammenarbeit")
+   zeigen weiterhin auf im-aufbau.html. Zum Freischalten später: Links in
+   index.html auf die jeweiligen Unterseiten setzen.
    AUCH DEAKTIVIERT (auf Wunsch, Seite wird überarbeitet):
    a) index.html Hinweiszeile: KEV-Link KOMPLETT AUSBLENDET (steht als
       HTML-Kommentar mit Anleitung in der Datei; Freischalten = Kommentar
